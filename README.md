@@ -1,29 +1,38 @@
 # Ingenio
 
-Aplicación nativa para iOS 17 o posterior con 100 puzles originales en español. Funciona sin red, sin cuentas y sin dependencias externas en ejecución.
+Ingenio is a native iOS game with 100 original puzzles in Spanish. It runs offline on iOS 17 or later and requires no account or third-party runtime dependencies.
 
-## Jugar
+## How to play
 
-Pulsa la portada para continuar o desliza los niveles para elegir cualquier puzle. Cada caso incluye una escena independiente que puedes plegar con **El misterio**. La bombilla ofrece dos pistas y el lápiz abre un bloc individual. El botón de flecha curva deshace el último paso y el circular reinicia el tablero. Pulsa **Comprobar** para validar el resultado y descubrir el desenlace y la explicación. En cualquier caso ya resuelto puedes volver a **Leer desenlace**.
+Tap the cover to continue where you left off, or swipe through the levels to pick any puzzle. Each puzzle tells a standalone mystery. Tap the chevron above the story to collapse it and make more room for the puzzle.
 
-Los diez niveles combinan acertijos y tableros. La progresión es editorial y se apoya en el tamaño, las restricciones y la longitud de las soluciones. La dificultad percibida puede variar entre modalidades.
+- Tap the light bulb for two hints, one at a time.
+- Tap the pencil to open a separate notepad for the current puzzle.
+- Use the curved arrow to undo your last move or the circular arrow to reset the board.
+- Tap the checkmark to submit your answer. A correct answer reveals the ending and explains the solution.
 
-La interfaz cambia de una a dos columnas a partir de 600 puntos. Las acciones y el progreso se guardan en el dispositivo y las notas se almacenan en el directorio de documentos de la app. Eliminar la app también elimina esos datos.
+You can revisit any solved puzzle to read its ending again.
 
-## Compilar
+The ten levels mix riddles and interactive boards. Puzzles are ordered by board size, constraints, and the number of steps needed to solve them. Difficulty may vary across puzzle types.
 
-Abre `Ingenio.xcodeproj` en Xcode, selecciona el esquema **Ingenio** y un simulador de iPhone, y ejecuta con ⌘R.
+The layout switches from one column to two when the available width reaches 600 points. Ingenio saves your moves and progress on your device and stores notes in the app’s Documents directory. Deleting the app also deletes this data.
 
-Para instalar en un iPhone físico, configura una cuenta de desarrollador en Xcode y crea `Local.xcconfig` junto a `Signing.xcconfig` con tu equipo de Apple y un identificador de paquete propio. Git ignora el archivo local.
+## Build and run
+
+Open `Ingenio.xcodeproj` in Xcode, select the **Ingenio** scheme and an iPhone simulator, then press **⌘R** to run the app.
+
+To install the app on a physical iPhone, add your Apple developer account in Xcode. Create `Local.xcconfig` alongside `Signing.xcconfig` and enter your Apple team ID and a unique bundle identifier. Git ignores this local file.
 
 ```xcconfig
-DEVELOPMENT_TEAM = TU_EQUIPO
-INGENIO_BUNDLE_ID = com.ejemplo.ingenio
+DEVELOPMENT_TEAM = YOUR_TEAM_ID
+INGENIO_BUNDLE_ID = com.example.ingenio
 ```
 
-## Verificar
+## Run the tests
 
-Ejecuta ⌘U sobre un simulador para probar la carga del catálogo, los símbolos y el ajuste de las vistas. Para reproducir las soluciones y comprobar el historial desde la raíz del proyecto:
+Select a simulator in Xcode and press **⌘U** to check that the puzzle catalog loads, all symbols are available, and the views fit the tested screen sizes.
+
+To replay the saved solutions and verify move history, run these commands from the project root.
 
 ```sh
 mkdir -p .build
@@ -31,12 +40,14 @@ swiftc Ingenio/Puzzle.swift Checks/main.swift -o .build/verify
 .build/verify
 ```
 
-El catálogo y las ilustraciones ya están incluidos en el proyecto. Para regenerarlos de forma opcional:
+The generator checks board constraints and solutions through search, enumeration, or reverse construction. For text riddles, it combines calculations, finite searches, and reasoned answers. The Swift verifier tests the game engine against the saved solutions. These checks do not measure how difficult players find each puzzle.
+
+## Regenerate the catalog and artwork
+
+The project already includes the puzzle catalog and illustrations. To regenerate them and rebuild the Xcode project, run the following commands from the project root.
 
 ```sh
 python3 Tools/catalog.py
 uv run --with pillow python Tools/art.py
 xcodegen generate
 ```
-
-El generador comprueba restricciones y soluciones de los tableros mediante búsqueda, enumeración o construcción inversa. En los acertijos de texto combina cálculos, búsquedas finitas y respuestas razonadas. El verificador Swift prueba el motor con las soluciones guardadas. No mide la dificultad con jugadores.
