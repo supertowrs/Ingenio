@@ -1,0 +1,12 @@
+.build/
+DerivedData/
+__pycache__/
+xcuserdata/
+.DS_Store
+*.xcuserstate
+Local.xcconfig
+*.zip
+*.ipa
+*.xcarchive/
+*.p12
+*.mobileprovision

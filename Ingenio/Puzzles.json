@@ -1,0 +1,3349 @@
+[
+  {
+    "kind": "number",
+    "title": "El faro de la bahía",
+    "symbol": "light.beacon.max",
+    "question": "El faro lanza un destello cada 5 segundos. Acabas de ver el primero. ¿Cuántos segundos pasarán desde ese primer destello hasta el cuarto?",
+    "hints": [
+      "El primer destello ya ha ocurrido.",
+      "Cuenta los espacios entre cuatro marcas."
+    ],
+    "explanation": "Del primero al segundo pasan 5 segundos, al tercero 10 y al cuarto 15. Solo hay tres intervalos.",
+    "solution": [
+      1,
+      5
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 1,
+    "scene": "El farero jura que no abandonó su puesto. Te entrega una cinta de diez segundos en la que se le oye silbar desde el primer destello hasta el cuarto. ¿Está entera?",
+    "ending": "¡Faltan cinco segundos! Al mirar la cinta a contraluz descubres un empalme. El farero pegó dos fragmentos del mismo silbido para tapar su ausencia."
+  },
+  {
+    "kind": "lights",
+    "title": "La última farola",
+    "symbol": "lightbulb",
+    "question": "Apaga todas las luces en 1 toque. Al tocar una casilla, cambian de estado esa luz y sus vecinas horizontales y verticales.",
+    "hints": [
+      "En un borde, parte de la cruz que forma un toque queda fuera del tablero.",
+      "Busca la luz que tiene otras dos encendidas a su lado."
+    ],
+    "explanation": "Cada luz encendida debe cambiar un número impar de veces. Las apagadas, un número par. Pulsa A1.",
+    "solution": [
+      0
+    ],
+    "size": 3,
+    "data": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "target": [
+      1
+    ],
+    "options": [],
+    "id": 2,
+    "scene": "Cada noche, a medianoche, una sombra cruza la pared de la pensión. La dueña te deja probar el alumbrado de la calle, pero el viejo interruptor solo aguantará una pulsación.",
+    "ending": "A oscuras, la sombra sigue caminando. Te asomas al patio y ves al hijo de la dueña ensayando una obra de sombras chinescas con una linterna."
+  },
+  {
+    "kind": "number",
+    "title": "Una carrera reñida",
+    "symbol": "flag.checkered",
+    "question": "A pocos metros de la meta adelantas a quien va en segundo lugar. Nadie más cambia de posición. ¿En qué puesto terminas?",
+    "hints": [
+      "Fíjate en el puesto de quien acabas de adelantar.",
+      "¿Has llegado a adelantar a quien encabeza la carrera?"
+    ],
+    "explanation": "Ocupas el puesto de la persona que iba segunda. Quien iba en cabeza sigue delante.",
+    "solution": [
+      2
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 3,
+    "scene": "En la foto de llegada falta el borde izquierdo. Te acaban de colgar la medalla de oro y, sin embargo, recuerdas muy bien el último adelantamiento.",
+    "ending": "Devuelves el oro. Al levantar el marco encuentras el trozo doblado de la foto. En él aparece la verdadera ganadora, ya con los brazos en alto."
+  },
+  {
+    "kind": "coins",
+    "title": "El franqueo",
+    "symbol": "scalemass",
+    "question": "Escoge exactamente 2 fichas que sumen 16. Puedes usar cada ficha una sola vez.",
+    "hints": [
+      "Resta del objetivo la ficha que quieras probar. ¿Puedes formar el resto con las fichas que te quedan?",
+      "Incluye la ficha de 7. Quedan 9 puntos por reunir."
+    ],
+    "explanation": "La única combinación es 7 + 9 = 16.",
+    "solution": [
+      0,
+      5
+    ],
+    "size": 0,
+    "data": [
+      7,
+      10,
+      1,
+      3,
+      8,
+      9
+    ],
+    "target": [
+      2,
+      16
+    ],
+    "options": [],
+    "id": 4,
+    "scene": "Ha llegado una carta a tu nombre con dos sellos arrancados. El matasellos aún deja leer el franqueo total. Elige las fichas que representan los dos sellos perdidos.",
+    "ending": "Pides al filatélico los sellos de 7 y 9. Puestos uno junto al otro, sus dibujos forman la fachada del hotel donde se escribió la carta."
+  },
+  {
+    "kind": "choice",
+    "title": "El espejo del café",
+    "symbol": "cup.and.saucer",
+    "question": "Desde la calle lees «CAFÉ» en el cristal. Dentro, miras las mismas letras desde atrás. ¿Qué letra, aunque esté invertida, queda a tu izquierda del todo?",
+    "hints": [
+      "Imagina las letras pegadas al cristal.",
+      "Al cambiar de lado se intercambian izquierda y derecha."
+    ],
+    "explanation": "Desde dentro, el orden es É, F, A, C. La É queda a la izquierda.",
+    "solution": [
+      3
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [
+      "C",
+      "A",
+      "F",
+      "É"
+    ],
+    "id": 5,
+    "scene": "Alguien ha deslizado una nota bajo la puerta del café. «Siéntate bajo la primera letra que veas a tu izquierda desde dentro. Ven sin paraguas». Fuera diluvia.",
+    "ending": "Bajo la É hay una gotera. Una gota cae en tu servilleta y revela un mensaje escrito con tinta invisible. Por eso sobraba el paraguas."
+  },
+  {
+    "kind": "trail",
+    "title": "Huellas en la nieve",
+    "symbol": "point.topleft.down.to.point.bottomright.curvepath",
+    "question": "Desde el punto de partida, recorre todas las casillas libres una sola vez. Termina en la bandera. Toca la siguiente casilla en horizontal o vertical. Las cruces bloquean el paso.",
+    "hints": [
+      "Reserva una salida para cada rincón. Si entras en una zona y cierras el paso de vuelta, tendrás que acabar allí.",
+      "El recorrido empieza así: C1 → B1 → B2."
+    ],
+    "explanation": "Para no aislar ninguna casilla, sigue este recorrido: C1 → B1 → B2 → C2 → C3 → B3 → A3 → A2.",
+    "solution": [
+      1,
+      4,
+      5,
+      8,
+      7,
+      6,
+      3
+    ],
+    "size": 3,
+    "data": [
+      0
+    ],
+    "target": [
+      2,
+      3
+    ],
+    "options": [],
+    "id": 6,
+    "scene": "El vigilante del refugio salió antes del alba a revisar las trampillas del tejado. El viento ha borrado el rastro entre la escalera y su bufanda roja. Reconstruye sus pasos.",
+    "ending": "Desde la última trampilla oyes un estornudo. El vigilante bajó al desván para rescatar a un cachorro y el viento cerró la tapa tras él."
+  },
+  {
+    "kind": "number",
+    "title": "Los gatos del patio",
+    "symbol": "cat",
+    "question": "En cada esquina de un patio cuadrado hay un gato. Cada uno ve a los otros tres. ¿Cuál es el menor número de gatos que puede haber en el patio?",
+    "hints": [
+      "Dibuja el patio visto desde arriba.",
+      "Un mismo gato puede ser visto por varios compañeros."
+    ],
+    "explanation": "Basta un gato en cada una de las cuatro esquinas. Los otros tres que ve cada uno ya están contados.",
+    "solution": [
+      4
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 7,
+    "scene": "La vecina del ático exige que retires una colonia entera de gatos. Para demostrar cuántos hay, entrega una foto tomada desde cada esquina. En las cuatro se repiten los mismos cascabeles.",
+    "ending": "Cruzas las fotos por el color de los cascabeles. Son los mismos cuatro gatos, retratados una y otra vez desde ángulos distintos."
+  },
+  {
+    "kind": "line",
+    "title": "La cola del cine",
+    "symbol": "person.3",
+    "question": "Ordena de izquierda a derecha, del primer puesto al último.\n• Dani va antes que Alba.\n• Bruno va justo antes que Dani.\n• Alba va antes que Cora.",
+    "hints": [
+      "Agrupa a quienes van seguidos. Prueba a mover el bloque sin cambiar su orden.",
+      "Bruno ocupa el primer puesto y Cora, el último."
+    ],
+    "explanation": "El único orden que cumple todas las pistas es Bruno → Dani → Alba → Cora.",
+    "solution": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [
+      "Alba",
+      "Bruno",
+      "Cora",
+      "Dani"
+    ],
+    "id": 8,
+    "scene": "La primera persona de la cola recibió una entrada dorada. Ahora cuatro amigos aseguran tenerla. La taquillera recuerda cómo llegaron, aunque ha olvidado sus caras.",
+    "ending": "Bruno iba primero. Al dorso de su entrada encuentras la marca del talonario. Las otras tres están pintadas con el mismo rotulador que asoma de su bolsillo."
+  },
+  {
+    "kind": "number",
+    "title": "Dos manos",
+    "symbol": "hand.raised",
+    "question": "Un cajón contiene 6 guantes izquierdos y 6 derechos, todos de la misma talla y color. A oscuras, ¿cuántos debes sacar como mínimo para garantizar un par que puedas ponerte?",
+    "hints": [
+      "Piensa en la peor suerte posible.",
+      "Podrías empezar sacando todos los de una mano."
+    ],
+    "explanation": "Los seis primeros podrían ser izquierdos o todos derechos. El séptimo garantiza el par.",
+    "solution": [
+      7
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 9,
+    "scene": "En el camerino de un ilusionista hay una apuesta escrita en el espejo. «Con seis intentos siempre consigo un par a oscuras». Antes de aceptar, revisas el cajón.",
+    "ending": "Le pides que lo intente con tus guantes. Esta vez exige luz. Al examinar los suyos, notas una costura en relieve en todos los derechos."
+  },
+  {
+    "kind": "jars",
+    "title": "Un litro de limonada",
+    "symbol": "drop",
+    "question": "Consigue exactamente 1 litro en cualquier jarra. Toca primero el origen y luego el destino. El agua pasa hasta que se vacía una o se llena la otra. No puedes tirar ni añadir agua.",
+    "hints": [
+      "Crea una pequeña diferencia entre dos cantidades. Aprovecha el espacio que queda en una jarra a medio llenar para medir lo que viertes.",
+      "Empieza con estos trasvases: A → B, B → C."
+    ],
+    "explanation": "Puedes conseguirlo en 2 trasvases. A → B, B → C.",
+    "solution": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "size": 0,
+    "data": [
+      5,
+      3,
+      2
+    ],
+    "target": [
+      1
+    ],
+    "options": [],
+    "id": 10,
+    "scene": "Cada vez que preparan limonada para la feria, desaparece un litro. La vendedora te presta tres jarras sin marcas para que midas esa cantidad de agua y compruebes su botella.",
+    "ending": "Viertes el litro en la botella que lleva grabado «2 L» y se llena hasta el borde. Alguien había cambiado las etiquetas de todo el puesto."
+  },
+  {
+    "kind": "number",
+    "title": "El último vagón",
+    "symbol": "tram",
+    "question": "El vagón cafetería es el quinto contando desde la locomotora y el tercero contando desde la cola. Sin incluir la locomotora, ¿cuántos vagones hay?",
+    "hints": [
+      "Cuenta lo que hay delante y detrás del café.",
+      "El vagón central de tu cuenta aparece en ambos recuentos."
+    ],
+    "explanation": "Hay cuatro delante del café, el propio café y dos detrás. En total, siete.",
+    "solution": [
+      7
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 11,
+    "scene": "El jefe de estación contó ocho vagones al salir. En la siguiente parada falta la estafeta de correos. La camarera anotó la posición de su vagón justo antes de llegar.",
+    "ending": "Solo llegaron siete. El guardagujas encuentra la estafeta en la vía de servicio, desenganchada durante la parada que el maquinista negó haber hecho."
+  },
+  {
+    "kind": "ice",
+    "title": "Lago helado",
+    "symbol": "snowflake",
+    "question": "Llega a la bandera en 3 deslizamientos o menos. Toca uno de los destinos señalados. Solo te detienen los bordes y las rocas. Pasar por la bandera sin parar no cuenta.",
+    "hints": [
+      "Trabaja desde la bandera hacia atrás. ¿Contra qué obstáculo puedes frenar para quedarte justo en ella?",
+      "Empieza por B1."
+    ],
+    "explanation": "Una ruta mínima, indicando dónde frenar en cada turno: A1 → B1 → B2 → D2.",
+    "solution": [
+      1,
+      5,
+      7
+    ],
+    "size": 4,
+    "data": [
+      2,
+      9,
+      13,
+      14
+    ],
+    "target": [
+      0,
+      7,
+      3
+    ],
+    "options": [],
+    "id": 12,
+    "scene": "Una cometa cayó en mitad del lago y desde entonces alguien golpea el hielo junto a ella. Tienes un pequeño trineo con una cámara y batería para tres impulsos.",
+    "ending": "La cámara enfoca una hebilla de metal. Cada ráfaga levanta la cola de la cometa y la hebilla vuelve a golpear el hielo."
+  },
+  {
+    "kind": "number",
+    "title": "El papel doblado",
+    "symbol": "doc",
+    "question": "Doblas una hoja por la mitad y después otra vez por la mitad, haciendo coincidir los bordes. Perforas todas las capas con un solo agujero diminuto, lejos de pliegues y bordes. ¿Cuántos agujeros verás al desplegarla?",
+    "hints": [
+      "¿Cuántas capas hay tras el primer doblez?",
+      "Cada doblez duplica el número de capas."
+    ],
+    "explanation": "Se perforan cuatro capas. Como el agujero no toca ningún pliegue, las cuatro marcas quedan separadas.",
+    "solution": [
+      4
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 13,
+    "scene": "En la biblioteca han encontrado un plano agujereado. El conserje dice que oyó una sola vez la perforadora. Repite el gesto que describe para comprobar su versión.",
+    "ending": "Los cuatro orificios del plano encajan al doblarlo. El conserje decía la verdad. Al mirar a través de ellos, los cuatro pisos señalan el mismo conducto."
+  },
+  {
+    "kind": "pegs",
+    "title": "Salto de rana",
+    "symbol": "circle.hexagongrid",
+    "question": "Deja una sola ficha en la casilla de la estrella. Toca una ficha y después un hueco a dos pasos, en horizontal o vertical. Debes saltar sobre otra ficha, que se retira.",
+    "hints": [
+      "Piensa en el último salto hacia la estrella. Evita dejar una ficha aislada lejos de las demás.",
+      "Prueba estos primeros saltos: A2 → C2."
+    ],
+    "explanation": "Una solución, con el origen y el destino de cada salto: A2 → C2, C3 → C1.",
+    "solution": [
+      3,
+      5,
+      8,
+      2
+    ],
+    "size": 3,
+    "data": [
+      3,
+      4,
+      8
+    ],
+    "target": [
+      2
+    ],
+    "options": [],
+    "id": 14,
+    "scene": "En la fuente seca hay varias ranas de bronce sobre un tablero. Una inscripción promete agua cuando la última rana alcance la estrella. Algunas tienen la barriga recién pulida.",
+    "ending": "La última rana hunde la estrella y oyes correr agua. Bajo las demás queda un surco brillante. Alguien usa el mecanismo cada mañana para regar el jardín."
+  },
+  {
+    "kind": "choice",
+    "title": "La letra fugitiva",
+    "symbol": "textformat",
+    "question": "¿Qué letra aparece una vez en «minuto», dos en «momento» y ninguna en «hora»?",
+    "hints": [
+      "Olvida el reloj y mira las palabras.",
+      "Solo dos letras se repiten en «momento»."
+    ],
+    "explanation": "La m aparece al principio de minuto, dos veces en momento y nunca en hora.",
+    "solution": [
+      0
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [
+      "m",
+      "n",
+      "o",
+      "t"
+    ],
+    "id": 15,
+    "scene": "El relojero ha dejado una adivinanza en su banco de trabajo. Cada cajoncito lleva una letra. Solo uno guarda la pieza que falta en el reloj de la estación.",
+    "ending": "Abres la M y encuentras el minutero. En el fondo del cajón se lee, con una letra diminuta, «Me tomé un minuto libre»."
+  },
+  {
+    "kind": "mosaic",
+    "title": "El ábaco",
+    "symbol": "square.grid.3x3",
+    "question": "Marca números hasta que la suma de cada fila y cada columna coincida con su objetivo en el margen. Cada número marcado cuenta en ambas direcciones.",
+    "hints": [
+      "Busca una línea con una sola combinación posible. Si una cifra supera el objetivo, puedes descartarla.",
+      "En la primera fila marca solo B1."
+    ],
+    "explanation": "Al cruzar las sumas de filas y columnas solo queda una selección: B1, C2, A3, C3.",
+    "solution": [
+      1,
+      5,
+      6,
+      8
+    ],
+    "size": 3,
+    "data": [
+      1,
+      1,
+      2,
+      6,
+      4,
+      6,
+      4,
+      4,
+      5
+    ],
+    "target": [
+      1,
+      6,
+      9,
+      4,
+      1,
+      11
+    ],
+    "options": [],
+    "id": 16,
+    "scene": "Una niña ha dibujado un ábaco en el vaho del escaparate. Antes de irse te ha señalado las cifras de los márgenes y, después, una hilera de cajones numerados.",
+    "ending": "Abres los cajones marcados. Cada uno guarda una pieza de madera. Al unirlas aparece un pequeño caballo idéntico al del escaparate, con la firma de la niña."
+  },
+  {
+    "kind": "number",
+    "title": "El árbol del parque",
+    "symbol": "tree",
+    "question": "Hace cinco años, el árbol del parque tenía 12 años más que el que plantó Vera. Hoy el de Vera tiene 8 años. ¿Cuántos años tiene hoy el del parque?",
+    "hints": [
+      "Los dos árboles han seguido creciendo.",
+      "La diferencia de edad se conserva."
+    ],
+    "explanation": "El árbol del parque sigue siendo 12 años mayor. Hoy tiene 8 + 12 = 20 años.",
+    "solution": [
+      2,
+      0
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 17,
+    "scene": "Van a talar el árbol más antiguo del parque. La placa que lo protegía ha desaparecido y el ayuntamiento exige que demuestres que ya ha cumplido veinte años. Vera conserva una foto fechada.",
+    "ending": "El árbol acaba de cumplir los veinte. En la ampliación de la foto distingues la placa original, medio oculta bajo una rama que hoy roza el suelo."
+  },
+  {
+    "kind": "queens",
+    "title": "La corte",
+    "symbol": "crown",
+    "question": "Coloca 4 reinas, una por fila y por columna. No pueden compartir ninguna diagonal, ni siquiera a distancia. Las cruces son casillas prohibidas y no cortan las diagonales.",
+    "hints": [
+      "Prueba primero en la fila con menos huecos. Cada reina descarta una columna entera y dos diagonales.",
+      "La primera fila lleva una reina en B1."
+    ],
+    "explanation": "La única colocación con columnas y diagonales distintas es B1, D2, A3, C4.",
+    "solution": [
+      1,
+      7,
+      8,
+      14
+    ],
+    "size": 4,
+    "data": [
+      13
+    ],
+    "target": [
+      4
+    ],
+    "options": [],
+    "id": 18,
+    "scene": "Cuatro retratos de reinas aparecieron boca abajo tras el baile. La restauradora ha visto que cada corona refleja un hilo de luz. Sitúalas sin que un reflejo alcance otro retrato.",
+    "ending": "Las luces caen sobre cuatro clavos del marco central. Al presionarlos se abre el compartimento donde la corte escondía sus cartas de amor."
+  },
+  {
+    "kind": "choice",
+    "title": "Un martes de viaje",
+    "symbol": "calendar",
+    "question": "Un barco zarpa un martes al mediodía. Tras exactamente 100 días de navegación, ¿qué día de la semana será en el puerto de origen?",
+    "hints": [
+      "Cada siete días vuelve a ser martes.",
+      "Catorce semanas son 98 días."
+    ],
+    "explanation": "Tras 98 días vuelve a ser martes. Dos días después es jueves.",
+    "solution": [
+      3
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [
+      "Domingo",
+      "Lunes",
+      "Miércoles",
+      "Jueves"
+    ],
+    "id": 19,
+    "scene": "Un marinero ha enviado un telegrama fechado en miércoles. «Hoy cumplimos cien días en el mar». Asegura que usa el calendario del puerto. La capitana conserva el registro de salida.",
+    "ending": "El centésimo día se cumple en jueves. En la oficina del puerto confirman que el telegrama se dejó preparado en tierra antes de zarpar."
+  },
+  {
+    "kind": "code",
+    "title": "La taquilla",
+    "symbol": "lock",
+    "question": "Deduce la clave de 3 cifras distintas del 1 al 4. Para cada intento, «Bien» indica cifras en su sitio y «Fuera», cifras correctas en otro lugar. Los recuentos son exactos.",
+    "hints": [
+      "Suma las dos columnas de cada intento para saber cuántas cifras de esa fila aparecen en la clave.",
+      "La primera cifra es 1. Táchala de los recuentos de cada intento que la incluya."
+    ],
+    "explanation": "La única clave compatible es 142. Comprueba los aciertos de cada fila contando primero las posiciones exactas y luego las demás coincidencias.",
+    "solution": [
+      1,
+      4,
+      2
+    ],
+    "size": 3,
+    "data": [
+      2,
+      3,
+      1,
+      0,
+      2,
+      1,
+      2,
+      4,
+      1,
+      2
+    ],
+    "target": [
+      4
+    ],
+    "options": [],
+    "id": 20,
+    "scene": "Un violín lleva toda la tarde sonando detrás de las taquillas vacías. De la única que sigue cerrada cuelga un papel con los intentos fallidos del encargado.",
+    "ending": "Al marcar 142, el violín se calla. Dentro hay una caja de música con un diminuto arco que roza una cuerda cada vez que gira la manivela del ventilador."
+  },
+  {
+    "kind": "number",
+    "title": "El reloj de la plaza",
+    "symbol": "clock",
+    "question": "Un reloj tarda 8 segundos desde la primera hasta la quinta campanada. El ritmo es constante. ¿Cuántos segundos tarda desde la primera hasta la duodécima?",
+    "hints": [
+      "Hay menos silencios que campanadas.",
+      "Los ocho segundos se reparten entre cuatro intervalos."
+    ],
+    "explanation": "Cada intervalo dura dos segundos. Entre doce golpes hay once intervalos, así que tarda 22 segundos.",
+    "solution": [
+      2,
+      2
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 21,
+    "scene": "La cámara del ayuntamiento se apagó con la primera campanada de medianoche y volvió con la última. El alcalde insiste en que el apagón duró medio minuto. Contrasta su versión.",
+    "ending": "El apagón duró 22 segundos. Los ocho que sobran en el informe coinciden con el tiempo que tarda el alcalde en cruzar desde su despacho hasta la cámara."
+  },
+  {
+    "kind": "lights",
+    "title": "Noche en el muelle",
+    "symbol": "lightbulb",
+    "question": "Apaga todas las luces en 3 toques o menos. Al tocar una casilla, cambian de estado esa luz y sus vecinas horizontales y verticales.",
+    "hints": [
+      "Pulsar dos veces la misma casilla anula el efecto. El orden de los toques da igual.",
+      "Prueba en A1. Después de resolver la primera fila de toques, pulsa debajo de cada luz que siga encendida en la fila anterior."
+    ],
+    "explanation": "Cada luz encendida debe cambiar un número impar de veces. Las apagadas, un número par. Pulsa A1 → C2 → C3.",
+    "solution": [
+      0,
+      5,
+      8
+    ],
+    "size": 3,
+    "data": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "target": [
+      3
+    ],
+    "options": [],
+    "id": 22,
+    "scene": "Los pescadores hablan de una luz que responde desde un barco hundido. Para distinguirla del reflejo de los faroles debes dejar el muelle a oscuras antes de que pase la siguiente ola.",
+    "ending": "Al apagar el último farol queda un punto verde. Se mueve contra la corriente. Un buzo está fotografiando el pecio con una linterna sujeta a la frente."
+  },
+  {
+    "kind": "number",
+    "title": "Un corte limpio",
+    "symbol": "scissors",
+    "question": "Un listón recto debe quedar en 8 trozos iguales. Si cada corte tarda 3 minutos y solo puedes cortar un trozo a la vez, ¿cuántos minutos necesitas como mínimo?",
+    "hints": [
+      "Ya empiezas con un trozo.",
+      "Cada corte añade solo uno al total."
+    ],
+    "explanation": "Hacen falta siete cortes. A tres minutos por corte son 21 minutos.",
+    "solution": [
+      2,
+      1
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 23,
+    "scene": "A las seis desapareció la llave del taller. El carpintero dice que empezó a cortar un listón a las seis menos veinte y que ya había terminado cuando sonó la hora.",
+    "ending": "Hasta trabajando sin pausa habría acabado a las seis y un minuto. Al enseñarle la cuenta, admite que dejó la sierra en marcha y salió a buscar la llave."
+  },
+  {
+    "kind": "coins",
+    "title": "Las pesas del mercado",
+    "symbol": "scalemass",
+    "question": "Escoge exactamente 3 fichas que sumen 32. Puedes usar cada ficha una sola vez.",
+    "hints": [
+      "Resta del objetivo la ficha que quieras probar. ¿Puedes formar el resto con las fichas que te quedan?",
+      "Incluye la ficha de 1. Quedan 31 puntos por reunir."
+    ],
+    "explanation": "La única combinación es 1 + 13 + 18 = 32.",
+    "solution": [
+      5,
+      3,
+      4
+    ],
+    "size": 0,
+    "data": [
+      6,
+      15,
+      10,
+      13,
+      18,
+      1,
+      20,
+      17
+    ],
+    "target": [
+      3,
+      32
+    ],
+    "options": [],
+    "id": 24,
+    "scene": "Una balanza del mercado se inclina aunque los platos estén vacíos. El inspector separó tres pesas sospechosas y anotó su valor total. Después alguien las mezcló con las demás.",
+    "ending": "Retiras las pesas de 1, 13 y 18. Las tres se quedan pegadas entre sí. Eran imanes y aún queda uno escondido bajo el plato izquierdo."
+  },
+  {
+    "kind": "choice",
+    "title": "La única verdad",
+    "symbol": "shippingbox",
+    "question": "Solo una de tres cajas contiene una joya. Una sola inscripción es cierta.\nA dice «Está en B».\nB dice «No está aquí».\nC dice «No está en A».\n¿Dónde está la joya?",
+    "hints": [
+      "Busca dos frases que se contradigan siempre.",
+      "A y B ya aportan una verdad entre las dos."
+    ],
+    "explanation": "A y B dicen cosas opuestas. La frase de C debe ser falsa, así que la joya está en A.",
+    "solution": [
+      0
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "id": 25,
+    "scene": "La joyera ha desaparecido la víspera de la subasta. En su mesa quedan tres cajas lacradas y una advertencia de su puño y letra. «Solo tendrás permiso para romper un sello».",
+    "ending": "Rompes el sello de A. La joya está allí, sobre un billete de tren y una nota para el subastador. «He decidido quedármela»."
+  },
+  {
+    "kind": "trail",
+    "title": "El cartero",
+    "symbol": "point.topleft.down.to.point.bottomright.curvepath",
+    "question": "Desde el punto de partida, recorre todas las casillas libres una sola vez. Termina en la bandera. Toca la siguiente casilla en horizontal o vertical. Las cruces bloquean el paso.",
+    "hints": [
+      "Reserva una salida para cada rincón. Si entras en una zona y cierras el paso de vuelta, tendrás que acabar allí.",
+      "El recorrido empieza así: D3 → D4 → C4 → C3."
+    ],
+    "explanation": "Para no aislar ninguna casilla, sigue este recorrido: D3 → D4 → C4 → C3 → C2 → D2 → D1 → C1 → B1 → A1 → A2 → B2 → B3.",
+    "solution": [
+      15,
+      14,
+      10,
+      6,
+      7,
+      3,
+      2,
+      1,
+      0,
+      4,
+      5,
+      9
+    ],
+    "size": 4,
+    "data": [
+      8,
+      12,
+      13
+    ],
+    "target": [
+      11,
+      9
+    ],
+    "options": [],
+    "id": 26,
+    "scene": "El cartero ha vuelto sin su saca. Recuerda haber pasado una vez por cada casa del barrio, desde la estafeta hasta la plaza. Si reconstruyes la ruta, podrás preguntar en la última casa antes de la plaza.",
+    "ending": "La vecina de la penúltima casilla reconoce la saca. El cartero la dejó en el porche para ayudarla con un paquete y salió con el paraguas de ella al hombro."
+  },
+  {
+    "kind": "number",
+    "title": "Los patos y las cabras",
+    "symbol": "bird",
+    "question": "En el corral solo hay patos y cabras. Cuentas 11 cabezas y 30 patas. Todos tienen sus patas completas. ¿Cuántas cabras hay?",
+    "hints": [
+      "Imagina que todos son patos.",
+      "Once patos tendrían 22 patas. Cada cambio a cabra añade dos."
+    ],
+    "explanation": "Sobran ocho patas respecto a once patos. Dos por cabra dan cuatro cabras.",
+    "solution": [
+      4
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 27,
+    "scene": "El granjero encontró la puerta del corral abierta al amanecer. La niebla solo te deja contar cabezas por encima de la valla y patas por debajo.",
+    "ending": "Quedan cuatro cabras y el granjero esperaba cinco. Al seguir las marcas de dos pezuñas en el barro, la encuentras en el huerto vecino. Aún lleva entre los dientes el cordel del pestillo."
+  },
+  {
+    "kind": "line",
+    "title": "La foto de grupo",
+    "symbol": "person.3",
+    "question": "Ordena de izquierda a derecha, del primer puesto al último.\n• Dani y Eva no van juntos.\n• Dani va justo antes que Cora.\n• Alba y Cora no van juntos.\n• Entre Dani y Alba hay una sola persona.\n• Eva va antes que Bruno.",
+    "hints": [
+      "Agrupa a quienes van seguidos. Prueba a mover el bloque sin cambiar su orden.",
+      "Eva ocupa el primer puesto y Cora, el último."
+    ],
+    "explanation": "El único orden que cumple todas las pistas es Eva → Alba → Bruno → Dani → Cora.",
+    "solution": [
+      4,
+      0,
+      1,
+      3,
+      2
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [
+      "Alba",
+      "Bruno",
+      "Cora",
+      "Dani",
+      "Eva"
+    ],
+    "id": 28,
+    "scene": "Alguien ha arrancado la cara del centro en la foto de la excursión. La fotógrafa conserva una lista de indicaciones que dio justo antes del disparo. Reconstruye la fila.",
+    "ending": "En el centro estaba Bruno. Le enseñas el hueco y se echa a reír. Su abuela lleva su cara en un relicario que tiene exactamente esa forma."
+  },
+  {
+    "kind": "number",
+    "title": "La torre de caracoles",
+    "symbol": "leaf",
+    "question": "Un caracol sube 4 metros cada día y resbala 2 cada noche. Sale al amanecer desde la base de un muro de 12 metros. ¿En qué día alcanza por primera vez la cima?",
+    "hints": [
+      "El último día ya no importa lo que ocurra de noche.",
+      "Calcula cuándo amanece a 8 metros."
+    ],
+    "explanation": "Después de cuatro noches está a 8 metros. Durante el quinto día sube los cuatro restantes.",
+    "solution": [
+      5
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 29,
+    "scene": "En lo alto de un muro aparece cada mañana una línea de plata. El jardinero sospecha del caracol que soltó hace unos días. Lleva un registro de cuánto avanza.",
+    "ending": "La primera marca apareció justo el quinto día. Con una lupa descubres al caracol dormido detrás de la hiedra, al final del rastro plateado."
+  },
+  {
+    "kind": "jars",
+    "title": "El reparto de aceite",
+    "symbol": "drop",
+    "question": "Consigue exactamente 4 litros en cualquier jarra. Toca primero el origen y luego el destino. El agua pasa hasta que se vacía una o se llena la otra. No puedes tirar ni añadir agua.",
+    "hints": [
+      "Crea una pequeña diferencia entre dos cantidades. Aprovecha el espacio que queda en una jarra a medio llenar para medir lo que viertes.",
+      "Empieza con estos trasvases: A → B, B → C."
+    ],
+    "explanation": "Puedes conseguirlo en 6 trasvases. A → B, B → C, C → A, B → C, A → B, B → C.",
+    "solution": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      1,
+      2
+    ],
+    "size": 0,
+    "data": [
+      8,
+      5,
+      3
+    ],
+    "target": [
+      4
+    ],
+    "options": [],
+    "id": 30,
+    "scene": "Una cooperativa recibe quejas sobre sus latas de aceite. La encargada te pide que calibres una lata con agua antes de abrir la cosecha nueva. Las únicas jarras disponibles no tienen marcas.",
+    "ending": "El agua medida rebosa por el borde de la lata. Bajo la base descubres un segundo fondo de hojalata que reduce su capacidad."
+  },
+  {
+    "kind": "number",
+    "title": "El escaparate",
+    "symbol": "tag",
+    "question": "Un sombrero y una cinta cuestan juntos 44 €. El sombrero cuesta 36 € más que la cinta. ¿Cuántos euros cuesta la cinta?",
+    "hints": [
+      "Si la cinta costara 8 €, ¿cuánto costaría el conjunto?",
+      "Quita el suplemento del sombrero y reparte lo restante."
+    ],
+    "explanation": "Sin los 36 € de diferencia quedan 8 € para dos partes iguales. La cinta vale 4 € y el sombrero 40 €.",
+    "solution": [
+      4
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 31,
+    "scene": "Al volver de la modista, Inés encuentra dos recibos en el bolsillo. Uno es por el conjunto y el otro, de ocho euros, supuestamente por la cinta. Comprueba si el segundo recibo es suyo.",
+    "ending": "La cinta cuesta cuatro euros. La modista reconoce el recibo de ocho. Alguien había encargado dos cintas idénticas para copiar el sombrero de Inés."
+  },
+  {
+    "kind": "ice",
+    "title": "La pista de curling",
+    "symbol": "snowflake",
+    "question": "Llega a la bandera en 5 deslizamientos o menos. Toca uno de los destinos señalados. Solo te detienen los bordes y las rocas. Pasar por la bandera sin parar no cuenta.",
+    "hints": [
+      "Trabaja desde la bandera hacia atrás. ¿Contra qué obstáculo puedes frenar para quedarte justo en ella?",
+      "Empieza por D3."
+    ],
+    "explanation": "Una ruta mínima, indicando dónde frenar en cada turno: D2 → D3 → C3 → C4 → A4 → A5.",
+    "solution": [
+      13,
+      12,
+      17,
+      15,
+      20
+    ],
+    "size": 5,
+    "data": [
+      5,
+      9,
+      11,
+      14,
+      18,
+      22
+    ],
+    "target": [
+      8,
+      20,
+      5
+    ],
+    "options": [],
+    "id": 32,
+    "scene": "Cada noche, una piedra de curling aparece en el mismo punto de la pista cerrada. El entrenador cree que alguien entra por la ventana. Comprueba si es posible llevarla allí desde la puerta.",
+    "ending": "Tu recorrido deja cinco marcas de frenado sobre otras cinco ya existentes. Junto a la puerta hay un cepillo diminuto. El club infantil estaba ensayando a escondidas."
+  },
+  {
+    "kind": "choice",
+    "title": "La esfera invertida",
+    "symbol": "clock",
+    "question": "En un espejo vertical ves las agujas de un reloj de doce horas como si fueran las 3:40. ¿Qué hora marca el reloj real?",
+    "hints": [
+      "El eje del espejo pasa por el 12 y el 6.",
+      "La aguja de los minutos se refleja del 8 al 4."
+    ],
+    "explanation": "El reflejo y la hora real suman doce horas. A las 8:20, el minutero apunta al 4 y la aguja corta está entre el 8 y el 9.",
+    "solution": [
+      2
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [
+      "9:20",
+      "8:40",
+      "8:20",
+      "9:40"
+    ],
+    "id": 33,
+    "scene": "La única foto de la fiesta muestra el reloj del salón a través de un espejo. El pianista asegura que a esa hora ya se había marchado. Su último tren salía a las ocho.",
+    "ending": "La foto se tomó a las 8:20. En el borde del espejo ves una mano con el anillo del pianista, aún apoyada sobre las teclas. Perdió el tren."
+  },
+  {
+    "kind": "pegs",
+    "title": "Canicas de jade",
+    "symbol": "circle.hexagongrid",
+    "question": "Deja una sola ficha en la casilla de la estrella. Toca una ficha y después un hueco a dos pasos, en horizontal o vertical. Debes saltar sobre otra ficha, que se retira.",
+    "hints": [
+      "Piensa en el último salto hacia la estrella. Evita dejar una ficha aislada lejos de las demás.",
+      "Prueba estos primeros saltos: D1 → B1."
+    ],
+    "explanation": "Una solución, con el origen y el destino de cada salto: D1 → B1, A1 → C1, C1 → C3, C3 → A3.",
+    "solution": [
+      3,
+      1,
+      0,
+      2,
+      2,
+      10,
+      10,
+      8
+    ],
+    "size": 4,
+    "data": [
+      0,
+      2,
+      3,
+      6,
+      9
+    ],
+    "target": [
+      8
+    ],
+    "options": [],
+    "id": 34,
+    "scene": "El anticuario sacude una caja china y algo tintinea bajo el tablero de jade. En la tapa, una estrella desgastada marca dónde debe quedar la última canica para soltar el cierre.",
+    "ending": "Bajo la estrella cae una pequeña llave de plata. Encaja en la vitrina que el anticuario llevaba años abriendo por detrás."
+  },
+  {
+    "kind": "number",
+    "title": "La fila del cine",
+    "symbol": "ticket",
+    "question": "Hay 20 butacas numeradas del 1 al 20 en una fila. Primero se ocupan los múltiplos de 2 y después los de 3 que seguían vacíos. ¿Cuántas butacas quedan libres?",
+    "hints": [
+      "Los múltiplos de seis están en los dos grupos.",
+      "De los diez impares, elimina los que sean múltiplos de tres."
+    ],
+    "explanation": "Quedan libres 1, 5, 7, 11, 13, 17 y 19. Son siete butacas.",
+    "solution": [
+      7
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 35,
+    "scene": "El acomodador asegura que la sala estaba llena cuando encontró un abrigo en una butaca vacía. Dos grupos de espectadores ocuparon la única fila siguiendo una curiosa costumbre.",
+    "ending": "Siete asientos quedaron libres. El abrigo estaba en el 13. En el bolsillo aparece una entrada para la sesión de ayer, con ese mismo número."
+  },
+  {
+    "kind": "mosaic",
+    "title": "Cuentas cruzadas",
+    "symbol": "square.grid.3x3",
+    "question": "Marca números hasta que la suma de cada fila y cada columna coincida con su objetivo en el margen. Cada número marcado cuenta en ambas direcciones.",
+    "hints": [
+      "Busca una línea con una sola combinación posible. Si una cifra supera el objetivo, puedes descartarla.",
+      "En la primera fila marca solo A1."
+    ],
+    "explanation": "Al cruzar las sumas de filas y columnas solo queda una selección: A1, B2, C2, A3.",
+    "solution": [
+      0,
+      4,
+      5,
+      6
+    ],
+    "size": 3,
+    "data": [
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      3
+    ],
+    "target": [
+      3,
+      2,
+      2,
+      5,
+      1,
+      1
+    ],
+    "options": [],
+    "id": 36,
+    "scene": "Un proveedor exige que le paguen dos veces. La contable recuerda que marcaba cada factura pagada en una cuadrícula, pero la lluvia se llevó las marcas. Solo quedan las sumas.",
+    "ending": "Al reconstruir las marcas ves que la misma factura figura en el libro de compras y en el de devoluciones. El proveedor había vuelto a presentar la copia."
+  },
+  {
+    "kind": "number",
+    "title": "El cubo azul",
+    "symbol": "cube",
+    "question": "Pintas las seis caras de un cubo y lo divides en 27 cubitos iguales en una cuadrícula de 3 × 3 × 3. ¿Cuántos cubitos tienen exactamente dos caras pintadas?",
+    "hints": [
+      "Distingue esquinas, aristas y centros.",
+      "Las esquinas tienen tres caras pintadas. Mira el centro de cada arista."
+    ],
+    "explanation": "Cada una de las doce aristas tiene un cubito central con dos caras pintadas.",
+    "solution": [
+      1,
+      2
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 37,
+    "scene": "Un escultor recibe su obra desmontada en una bolsa. En la vitrina hay once piezas con dos caras azules. El transportista insiste en que ese grupo está completo.",
+    "ending": "Falta una de las doce piezas de arista. La encuentras pegada al fondo de la bolsa por una mancha de pintura todavía fresca."
+  },
+  {
+    "kind": "queens",
+    "title": "Las torres del valle",
+    "symbol": "crown",
+    "question": "Coloca 5 reinas, una por fila y por columna. No pueden compartir ninguna diagonal, ni siquiera a distancia. Las cruces son casillas prohibidas y no cortan las diagonales.",
+    "hints": [
+      "Prueba primero en la fila con menos huecos. Cada reina descarta una columna entera y dos diagonales.",
+      "La primera fila lleva una reina en C1."
+    ],
+    "explanation": "La única colocación con columnas y diagonales distintas es C1, A2, D3, B4, E5.",
+    "solution": [
+      2,
+      5,
+      13,
+      16,
+      24
+    ],
+    "size": 5,
+    "data": [
+      21,
+      9,
+      10,
+      11,
+      14,
+      22
+    ],
+    "target": [
+      5
+    ],
+    "options": [],
+    "id": 38,
+    "scene": "Al amanecer, una torre del valle envía una señal que se repite sin fin entre las demás. Usa las reinas del mapa para situar las almenaras sin que se devuelvan la luz.",
+    "ending": "Cuando cesan los reflejos, la señal original sigue brillando en la ladera. Es el cristal de unos prismáticos olvidados por el vigía."
+  },
+  {
+    "kind": "number",
+    "title": "El ferry",
+    "symbol": "ferry",
+    "question": "Dos ferris salen juntos a las 9:00. Uno vuelve a salir cada 18 minutos y el otro cada 24. ¿Cuántos minutos pasarán hasta su siguiente salida conjunta?",
+    "hints": [
+      "Busca un tiempo que sea un número entero de vueltas de ambos.",
+      "Escribe los primeros múltiplos de 24."
+    ],
+    "explanation": "24 y 48 no son múltiplos de 18. El 72 sí lo es. Coinciden tras cuatro vueltas y tres vueltas, respectivamente.",
+    "solution": [
+      7,
+      2
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 39,
+    "scene": "En la grabadora de un viajero suenan dos sirenas a la vez. «Fue la primera vez que volvieron a salir juntos», declara. En el reverso de su billete alguien escribió las 10:00.",
+    "ending": "Las sirenas coincidieron a las 10:12. Esos doce minutos aclaran el desfase que también aparece en los otros billetes. El reloj de la taquilla atrasa."
+  },
+  {
+    "kind": "code",
+    "title": "El maletín",
+    "symbol": "lock",
+    "question": "Deduce la clave de 3 cifras distintas del 1 al 6. Para cada intento, «Bien» indica cifras en su sitio y «Fuera», cifras correctas en otro lugar. Los recuentos son exactos.",
+    "hints": [
+      "Suma las dos columnas de cada intento para saber cuántas cifras de esa fila aparecen en la clave.",
+      "La primera cifra es 6. Táchala de los recuentos de cada intento que la incluya."
+    ],
+    "explanation": "La única clave compatible es 615. Comprueba los aciertos de cada fila contando primero las posiciones exactas y luego las demás coincidencias.",
+    "solution": [
+      6,
+      1,
+      5
+    ],
+    "size": 3,
+    "data": [
+      1,
+      6,
+      3,
+      0,
+      2,
+      1,
+      2,
+      6,
+      0,
+      2,
+      6,
+      4,
+      1,
+      1,
+      1
+    ],
+    "target": [
+      6
+    ],
+    "options": [],
+    "id": 40,
+    "scene": "Dos viajeros han intercambiado maletines en el tren. Uno de ellos ha dejado pistas sobre su clave para que puedas recuperar el equipaje sin forzar la cerradura. Algo dentro hace tictac.",
+    "ending": "La clave 615 abre el maletín. Dentro viajan doce despertadores, todos puestos a las seis y cuarto. Ya sabes cómo recuerda la combinación su dueño."
+  },
+  {
+    "kind": "number",
+    "title": "La página perdida",
+    "symbol": "book",
+    "question": "Al abrir un libro, los números de las dos páginas enfrentadas suman 157. La izquierda es par y la derecha impar. ¿Qué número tiene la página izquierda?",
+    "hints": [
+      "Son números consecutivos.",
+      "Si quitas uno a la página derecha, tendrías dos iguales."
+    ],
+    "explanation": "Al restar uno quedan 156, el doble de la izquierda. Las páginas son 78 y 79.",
+    "solution": [
+      7,
+      8
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 41,
+    "scene": "Han arrancado del diario de una exploradora la hoja que contiene su último mapa. En la foto del diario abierto, el mapa queda a la izquierda. Solo se conserva una anotación sobre la numeración.",
+    "ending": "Buscas el folio 78 en el archivo de mapas. Alguien lo había enmarcado del revés. Al darle la vuelta aparece la ruta de regreso de la exploradora."
+  },
+  {
+    "kind": "lights",
+    "title": "Las luciérnagas",
+    "symbol": "lightbulb",
+    "question": "Apaga todas las luces en 5 toques o menos. Al tocar una casilla, cambian de estado esa luz y sus vecinas horizontales y verticales.",
+    "hints": [
+      "Pulsar dos veces la misma casilla anula el efecto. El orden de los toques da igual.",
+      "Prueba en B1. Después de resolver la primera fila de toques, pulsa debajo de cada luz que siga encendida en la fila anterior."
+    ],
+    "explanation": "Cada luz encendida debe cambiar un número impar de veces. Las apagadas, un número par. Pulsa B1 → D2 → B3 → D3 → B4.",
+    "solution": [
+      1,
+      7,
+      9,
+      11,
+      13
+    ],
+    "size": 4,
+    "data": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "target": [
+      5
+    ],
+    "options": [],
+    "id": 42,
+    "scene": "En el jardín del relojero hay luciérnagas de latón conectadas entre sí. Anoche una de ellas echó a volar. Apaga el circuito y averigua qué bicho se ha colado entre las piezas.",
+    "ending": "El jardín queda a oscuras y un puntito se levanta del seto. Una luciérnaga de verdad había estado contestando a las señales del relojero."
+  },
+  {
+    "kind": "choice",
+    "title": "La caja de fruta",
+    "symbol": "leaf",
+    "question": "Tres cajas contienen, respectivamente, solo peras, solo manzanas o una mezcla de ambas. Sus etiquetas «Peras», «Manzanas» y «Mezcla» están todas mal. ¿De qué caja sacarías una sola fruta sin mirar para poder corregirlas todas?",
+    "hints": [
+      "Una de las etiquetas te garantiza que dentro solo hay una clase de fruta.",
+      "La que pone «Mezcla» no puede contener una mezcla."
+    ],
+    "explanation": "Saca una de «Mezcla». Si es pera, esa caja es de peras. La etiquetada «Manzanas» tiene que ser la mezcla y la otra contiene manzanas. Si sale manzana, invierte el razonamiento.",
+    "solution": [
+      2
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [
+      "Peras",
+      "Manzanas",
+      "Mezcla",
+      "Cualquiera"
+    ],
+    "id": 43,
+    "scene": "Alguien ha cambiado las etiquetas en la lonja para que el envío de fruta vuelva al puerto. La inspectora te permite meter la mano en una sola caja antes de que zarpe el barco.",
+    "ending": "Corriges las tres etiquetas. Al despegarlas descubres debajo el sello de la misma frutería que había ofrecido comprar el cargamento si se quedaba en tierra."
+  },
+  {
+    "kind": "coins",
+    "title": "El pago exacto",
+    "symbol": "scalemass",
+    "question": "Escoge exactamente 4 fichas que sumen 110. Puedes usar cada ficha una sola vez.",
+    "hints": [
+      "Resta del objetivo la ficha que quieras probar. ¿Puedes formar el resto con las fichas que te quedan?",
+      "Incluye la ficha de 31. Quedan 79 puntos por reunir."
+    ],
+    "explanation": "La única combinación es 31 + 32 + 12 + 35 = 110.",
+    "solution": [
+      6,
+      8,
+      2,
+      5
+    ],
+    "size": 0,
+    "data": [
+      18,
+      14,
+      12,
+      27,
+      1,
+      35,
+      31,
+      2,
+      32
+    ],
+    "target": [
+      4,
+      110
+    ],
+    "options": [],
+    "id": 44,
+    "scene": "La caja de la posada cuadra hasta el último céntimo, pero falta un recibo. La posadera oyó caer cuatro fichas en el cajón y recuerda cuánto costaba la habitación. Reconstruye el pago.",
+    "ending": "En las cuatro fichas hay restos de la misma cera violeta. La usa una sola huésped para sellar sus cartas. Entre ellas encuentras el recibo doblado."
+  },
+  {
+    "kind": "number",
+    "title": "La cena de gala",
+    "symbol": "fork.knife",
+    "question": "Todos los asistentes a una cena brindan una vez con cada uno de los demás. Se oyen 36 choques de copas, uno por pareja. ¿Cuántos asistentes hay?",
+    "hints": [
+      "Cada choque incluye a dos personas.",
+      "Si hay n asistentes, cada uno participa en n − 1 choques."
+    ],
+    "explanation": "Hay 72 participaciones en los 36 choques. Como 9 × 8 = 72, hay nueve asistentes.",
+    "solution": [
+      9
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 45,
+    "scene": "En la foto oficial de la cena aparecen ocho personas. El fotógrafo asegura que pasó la velada solo, detrás del objetivo. Una grabación recoge el brindis completo.",
+    "ending": "Hubo nueve comensales. Amplías el reflejo de una copa y ves al fotógrafo sentado a la mesa. La cámara disparaba sola con un temporizador."
+  },
+  {
+    "kind": "trail",
+    "title": "El invernadero",
+    "symbol": "point.topleft.down.to.point.bottomright.curvepath",
+    "question": "Desde el punto de partida, recorre todas las casillas libres una sola vez. Termina en la bandera. Toca la siguiente casilla en horizontal o vertical. Las cruces bloquean el paso.",
+    "hints": [
+      "Reserva una salida para cada rincón. Si entras en una zona y cierras el paso de vuelta, tendrás que acabar allí.",
+      "El recorrido empieza así: E2 → D2 → C2 → C3 → D3 → D4."
+    ],
+    "explanation": "Para no aislar ninguna casilla, sigue este recorrido: E2 → D2 → C2 → C3 → D3 → D4 → E4 → E5 → D5 → C5 → C4 → B4 → B5 → A5 → A4 → A3 → A2 → A1 → B1 → B2.",
+    "solution": [
+      8,
+      7,
+      12,
+      13,
+      18,
+      19,
+      24,
+      23,
+      22,
+      17,
+      16,
+      21,
+      20,
+      15,
+      10,
+      5,
+      0,
+      1,
+      6
+    ],
+    "size": 5,
+    "data": [
+      2,
+      3,
+      4,
+      11,
+      14
+    ],
+    "target": [
+      9,
+      6
+    ],
+    "options": [],
+    "id": 46,
+    "scene": "Al abrir el invernadero encuentras cada maceta regada una sola vez. Las baldosas rotas siguen secas y el único rastro de barro va de la entrada al banco de orquídeas.",
+    "ending": "Sigues la ruta hasta el banco y apartas una hoja. Allí se ha quedado sin cuerda el pequeño jardinero mecánico que el dueño daba por perdido."
+  },
+  {
+    "kind": "number",
+    "title": "Un atajo entre plazas",
+    "symbol": "map",
+    "question": "Para llegar al mercado debes avanzar tres calles hacia el este y dos hacia el norte, en cualquier orden. La cuadrícula está completa. ¿Cuántos recorridos mínimos diferentes existen?",
+    "hints": [
+      "Todos los recorridos mínimos tienen cinco pasos.",
+      "Elige en qué dos posiciones vas al norte."
+    ],
+    "explanation": "Hay cinco opciones para un paso al norte y cuatro para el otro. Dividimos entre dos porque intercambiarlos da la misma ruta. Son diez.",
+    "solution": [
+      1,
+      0
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 47,
+    "scene": "El mensajero asegura que nadie pudo anticipar su recorrido hasta el mercado. En su bolsa encuentras nueve croquis distintos, todos de caminos mínimos. Comprueba si están todos.",
+    "ending": "Falta un décimo camino. Dibujas el único que no aparece y descubres que pasa junto al puesto donde alguien lo esperaba con un sobre a su nombre."
+  },
+  {
+    "kind": "line",
+    "title": "El desfile",
+    "symbol": "person.3",
+    "question": "Ordena de izquierda a derecha, del primer puesto al último.\n• Eva y Félix no van juntos.\n• Bruno y Alba no van juntos.\n• Eva va antes que Dani.\n• Félix no está en los extremos.\n• Entre Bruno y Eva hay una sola persona.\n• Félix va justo antes que Bruno.",
+    "hints": [
+      "Agrupa a quienes van seguidos. Prueba a mover el bloque sin cambiar su orden.",
+      "Alba ocupa el primer puesto y Dani, el último."
+    ],
+    "explanation": "El único orden que cumple todas las pistas es Alba → Félix → Bruno → Cora → Eva → Dani.",
+    "solution": [
+      0,
+      5,
+      1,
+      2,
+      4,
+      3
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [
+      "Alba",
+      "Bruno",
+      "Cora",
+      "Dani",
+      "Eva",
+      "Félix"
+    ],
+    "id": 48,
+    "scene": "El estandarte del desfile ha vuelto con una firma borrada. Lo llevaba la cuarta persona de la fila. La directora aún recuerda algunas posiciones del ensayo general, que se repitieron en la calle.",
+    "ending": "Cora llevaba el estandarte. Te muestra el guante con el que sujetó el asta. La tinta fresca ha dejado allí su firma entera, al revés."
+  },
+  {
+    "kind": "number",
+    "title": "Las agujas del museo",
+    "symbol": "clock",
+    "question": "Son exactamente las 4:20 en un reloj de agujas que avanzan de forma continua. ¿Cuántos grados mide el ángulo menor entre ellas?",
+    "hints": [
+      "La aguja de las horas no está exactamente sobre el 4.",
+      "En una hora recorre 30 grados. ¿Qué fracción de hora ha pasado?"
+    ],
+    "explanation": "El minutero está en el 4. La aguja corta ya ha recorrido un tercio de los 30 grados hacia el 5. La separación es de 10 grados.",
+    "solution": [
+      1,
+      0
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 49,
+    "scene": "En el retrato del fundador se ve un reloj a las cuatro y veinte. Las dos agujas parecen perfectamente superpuestas. La restauradora sospecha que alguien retocó el lienzo hace poco.",
+    "ending": "Deberían separarlas diez grados. Justo en ese ángulo, la luz rasante revela la aguja original bajo una capa de barniz reciente."
+  },
+  {
+    "kind": "jars",
+    "title": "La bodega",
+    "symbol": "drop",
+    "question": "Consigue exactamente 4 litros en cualquier jarra. Toca primero el origen y luego el destino. El agua pasa hasta que se vacía una o se llena la otra. No puedes tirar ni añadir agua.",
+    "hints": [
+      "Crea una pequeña diferencia entre dos cantidades. Aprovecha el espacio que queda en una jarra a medio llenar para medir lo que viertes.",
+      "Empieza con estos trasvases: A → C, C → B, A → C."
+    ],
+    "explanation": "Puedes conseguirlo en 10 trasvases. A → C, C → B, A → C, C → B, B → A, C → B, A → C, C → B, A → C, C → B.",
+    "solution": [
+      0,
+      2,
+      2,
+      1,
+      0,
+      2,
+      2,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      2,
+      2,
+      1,
+      0,
+      2,
+      2,
+      1
+    ],
+    "size": 0,
+    "data": [
+      13,
+      8,
+      5
+    ],
+    "target": [
+      4
+    ],
+    "options": [],
+    "id": 50,
+    "scene": "Una barrica sellada suena a hueco. Para comprobar si tiene un compartimento oculto, la bodeguera necesita una cantidad precisa de agua. Han desaparecido todas las probetas.",
+    "ending": "El agua llega a la marca antes de lo previsto. Al golpear la duela que queda seca se abre una cavidad con el antiguo libro de vendimias."
+  },
+  {
+    "kind": "number",
+    "title": "Las baldosas del patio",
+    "symbol": "square.grid.3x3",
+    "question": "Un patio cuadrado tiene una franja exterior de baldosas negras de una baldosa de ancho. Las demás son blancas. Todas son iguales y hay 36 negras. ¿Cuántas blancas hay?",
+    "hints": [
+      "Cuenta las esquinas una vez.",
+      "Quita las cuatro esquinas negras y reparte el resto entre los cuatro lados."
+    ],
+    "explanation": "Quedan 32 negras, ocho junto a cada lado blanco. El interior mide 8 × 8, así que hay 64 blancas.",
+    "solution": [
+      6,
+      4
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 51,
+    "scene": "La factura del albañil incluye 81 baldosas blancas para el patio. Una enredadera cubre el interior y solo deja ver la franja negra. El propietario quiere saber cuántas blancas se instalaron.",
+    "ending": "Solo caben 64. Las otras 17 forman un sendero recién estrenado que sale por la puerta trasera y acaba en casa del albañil."
+  },
+  {
+    "kind": "ice",
+    "title": "El témpano",
+    "symbol": "snowflake",
+    "question": "Llega a la bandera en 7 deslizamientos o menos. Toca uno de los destinos señalados. Solo te detienen los bordes y las rocas. Pasar por la bandera sin parar no cuenta.",
+    "hints": [
+      "Trabaja desde la bandera hacia atrás. ¿Contra qué obstáculo puedes frenar para quedarte justo en ella?",
+      "Empieza por F1 → D1."
+    ],
+    "explanation": "Una ruta mínima, indicando dónde frenar en cada turno: F2 → F1 → D1 → D4 → E4 → E6 → B6 → B5.",
+    "solution": [
+      5,
+      3,
+      21,
+      22,
+      34,
+      31,
+      25
+    ],
+    "size": 6,
+    "data": [
+      1,
+      2,
+      12,
+      19,
+      20,
+      23,
+      27,
+      30,
+      35
+    ],
+    "target": [
+      11,
+      25,
+      7
+    ],
+    "options": [],
+    "id": 52,
+    "scene": "Una baliza sigue transmitiendo desde un témpano que todos creían desierto. Tu sonda puede deslizarse entre las grietas, pero le queda muy poca carga. Haz que se detenga junto a la señal.",
+    "ending": "La sonda encuentra unas huellas diminutas. Un pingüino ha arrastrado hasta su nido la reluciente baliza que se perdió en la última expedición."
+  },
+  {
+    "kind": "number",
+    "title": "Dos velas",
+    "symbol": "flame",
+    "question": "Dos velas de igual altura arden a ritmos constantes. Una se consume en 4 horas y la otra en 6. Las enciendes a la vez. ¿Tras cuántas horas será la segunda el doble de alta que la primera?",
+    "hints": [
+      "Imagina que ambas miden 12 centímetros.",
+      "Una pierde 3 centímetros por hora y la otra pierde 2."
+    ],
+    "explanation": "Tras tres horas quedan 3 y 6 centímetros. La segunda mide el doble.",
+    "solution": [
+      3
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 53,
+    "scene": "Justo cuando se abrió el pasadizo, un testigo vio que una vela doblaba en altura a la otra. El mayordomo las había encendido a medianoche. Su turno acabó a las dos.",
+    "ending": "El pasadizo se abrió a las tres. El mayordomo ya se había ido. En el relevo solo figura una firma, la de quien declaró haber visto las velas."
+  },
+  {
+    "kind": "pegs",
+    "title": "La constelación",
+    "symbol": "circle.hexagongrid",
+    "question": "Deja una sola ficha en la casilla de la estrella. Toca una ficha y después un hueco a dos pasos, en horizontal o vertical. Debes saltar sobre otra ficha, que se retira.",
+    "hints": [
+      "Piensa en el último salto hacia la estrella. Evita dejar una ficha aislada lejos de las demás.",
+      "Prueba estos primeros saltos: B5 → B3, D1 → D3."
+    ],
+    "explanation": "Una solución, con el origen y el destino de cada salto: B5 → B3, D1 → D3, B2 → D2, D2 → D4, D5 → D3, E3 → C3, C3 → A3.",
+    "solution": [
+      21,
+      11,
+      3,
+      13,
+      6,
+      8,
+      8,
+      18,
+      23,
+      13,
+      14,
+      12,
+      12,
+      10
+    ],
+    "size": 5,
+    "data": [
+      3,
+      6,
+      7,
+      8,
+      14,
+      16,
+      21,
+      23
+    ],
+    "target": [
+      10
+    ],
+    "options": [],
+    "id": 54,
+    "scene": "En la cúpula del observatorio falta una estrella en el dibujo de la noche del eclipse. La astrónoma ha dejado un tablero de clavijas que reproduce el cielo. Lleva la última a la marca.",
+    "ending": "La clavija final atraviesa el papel de la cúpula. Por el agujero entra un rayo de luz que completa la constelación en el suelo del observatorio."
+  },
+  {
+    "kind": "number",
+    "title": "Los faroles del paseo",
+    "symbol": "lightbulb",
+    "question": "Hay 40 faroles apagados, numerados del 1 al 40. Pasan 40 personas. La primera cambia el estado de todos, la segunda el de los múltiplos de 2 y así hasta la última, que cambia solo el 40. ¿Cuántos quedan encendidos?",
+    "hints": [
+      "Cada farol cambia una vez por cada divisor de su número.",
+      "Los divisores forman parejas, salvo cuando un número es un cuadrado perfecto."
+    ],
+    "explanation": "Solo los cuadrados tienen un número impar de divisores. Quedan encendidos 1, 4, 9, 16, 25 y 36. Son seis.",
+    "solution": [
+      6
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 55,
+    "scene": "Después de la fiesta, el sereno culpa a una avería de que sigan encendidos algunos faroles. Los vecinos recuerdan un juego en el que todos tocaron los interruptores.",
+    "ending": "Los seis faroles que siguen encendidos coinciden exactamente con tu lista. El sereno guarda la escalera. Esta vez no tiene que cambiar ni una bombilla."
+  },
+  {
+    "kind": "mosaic",
+    "title": "Las vidrieras",
+    "symbol": "square.grid.3x3",
+    "question": "Marca números hasta que la suma de cada fila y cada columna coincida con su objetivo en el margen. Cada número marcado cuenta en ambas direcciones.",
+    "hints": [
+      "Busca una línea con una sola combinación posible. Si una cifra supera el objetivo, puedes descartarla.",
+      "En la primera fila marca solo A1, B1, D1."
+    ],
+    "explanation": "Al cruzar las sumas de filas y columnas solo queda una selección: A1, B1, D1, A2, B3, C3, B4, D4.",
+    "solution": [
+      0,
+      1,
+      3,
+      4,
+      9,
+      10,
+      13,
+      15
+    ],
+    "size": 4,
+    "data": [
+      4,
+      2,
+      5,
+      1,
+      5,
+      2,
+      1,
+      3,
+      3,
+      1,
+      3,
+      5,
+      5,
+      2,
+      1,
+      1
+    ],
+    "target": [
+      7,
+      5,
+      4,
+      3,
+      9,
+      5,
+      3,
+      2
+    ],
+    "options": [],
+    "id": 56,
+    "scene": "Una restauradora encuentra números bajo el plomo de una vidriera. El diseño original se perdió en un incendio, pero los totales de los márgenes indican qué cristales llevaban pigmento.",
+    "ending": "Al teñir solo esas piezas, el sol proyecta unas iniciales sobre el altar. Por fin la restauradora puede poner nombre a la autora de la vidriera."
+  },
+  {
+    "kind": "number",
+    "title": "El peso falso",
+    "symbol": "scalemass",
+    "question": "Una de 27 monedas aparentemente idénticas pesa menos que las demás, que pesan lo mismo. Con una balanza de dos platillos, ¿cuántas pesadas necesitas como mínimo para garantizar que la encuentras?",
+    "hints": [
+      "La balanza puede dar tres resultados distintos.",
+      "Divide las monedas en tres grupos iguales. Compara dos de ellos."
+    ],
+    "explanation": "Si empatan, la falsa está en el tercer grupo. Si no, está en el más ligero. Repite con 9 y con 3. Tres pesadas bastan y dos solo distinguirían nueve casos.",
+    "solution": [
+      3
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 57,
+    "scene": "El tesorero afirma que descubrió una moneda falsa con solo dos pesadas, sin una pizca de suerte. Te reta a demostrar ante el consejo cuántas necesitaría para estar seguro.",
+    "ending": "Dos pesadas no garantizaban el hallazgo. Acorralado por la cuenta, el tesorero admite que ya sabía qué moneda buscar. La había marcado con una uña."
+  },
+  {
+    "kind": "queens",
+    "title": "El salón de baile",
+    "symbol": "crown",
+    "question": "Coloca 6 reinas, una por fila y por columna. No pueden compartir ninguna diagonal, ni siquiera a distancia. Las cruces son casillas prohibidas y no cortan las diagonales.",
+    "hints": [
+      "Prueba primero en la fila con menos huecos. Cada reina descarta una columna entera y dos diagonales.",
+      "La primera fila lleva una reina en D1."
+    ],
+    "explanation": "La única colocación con columnas y diagonales distintas es D1, A2, E3, B4, F5, C6.",
+    "solution": [
+      3,
+      6,
+      16,
+      19,
+      29,
+      32
+    ],
+    "size": 6,
+    "data": [
+      27,
+      11,
+      17
+    ],
+    "target": [
+      6
+    ],
+    "options": [],
+    "id": 58,
+    "scene": "Seis bailarinas con corona deben ocupar sus marcas sin cruzar los haces de luz que salen de sus vestidos. En el ensayo, una silueta de más apareció en el espejo. Repite la figura.",
+    "ending": "Al separarse los haces, la séptima silueta permanece inmóvil. Detrás del espejo hay un maniquí con el traje que faltaba del guardarropa."
+  },
+  {
+    "kind": "choice",
+    "title": "Una edad caprichosa",
+    "symbol": "calendar",
+    "question": "Anteayer tenía 17 años y el año que viene cumpliré 20. Si ambas cosas son ciertas, ¿qué día es hoy?",
+    "hints": [
+      "Un cambio de año tiene que caber entre anteayer y hoy.",
+      "El cumpleaños fue ayer, justo al terminar el año."
+    ],
+    "explanation": "Hoy es 1 de enero. El 30 de diciembre tenía 17, el 31 cumplí 18, este año cumpliré 19 y el siguiente 20.",
+    "solution": [
+      2
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [
+      "30 de diciembre",
+      "31 de diciembre",
+      "1 de enero",
+      "2 de enero"
+    ],
+    "id": 59,
+    "scene": "Una postal sin matasellos es la única prueba de cuándo salió de casa la joven heredera. Su familia cree que inventó las edades para despistar. Tú lees en voz alta lo que escribió.",
+    "ending": "La postal se escribió el día de Año Nuevo. En el registro de esa mañana encuentras su firma y, junto a ella, el destino del primer tren."
+  },
+  {
+    "kind": "code",
+    "title": "Cerradura de latón",
+    "symbol": "lock",
+    "question": "Deduce la clave de 4 cifras distintas del 1 al 6. Para cada intento, «Bien» indica cifras en su sitio y «Fuera», cifras correctas en otro lugar. Los recuentos son exactos.",
+    "hints": [
+      "Suma las dos columnas de cada intento para saber cuántas cifras de esa fila aparecen en la clave.",
+      "La primera cifra es 5. Táchala de los recuentos de cada intento que la incluya."
+    ],
+    "explanation": "La única clave compatible es 5432. Comprueba los aciertos de cada fila contando primero las posiciones exactas y luego las demás coincidencias.",
+    "solution": [
+      5,
+      4,
+      3,
+      2
+    ],
+    "size": 4,
+    "data": [
+      6,
+      5,
+      4,
+      1,
+      0,
+      2,
+      3,
+      1,
+      2,
+      6,
+      0,
+      2,
+      5,
+      3,
+      4,
+      2,
+      2,
+      2,
+      4,
+      5,
+      6,
+      1,
+      0,
+      2
+    ],
+    "target": [
+      6
+    ],
+    "options": [],
+    "id": 60,
+    "scene": "El aprendiz de cerrajero ha desaparecido dejando su banco impecable y un cajón cerrado. En el serrín se distinguen varios intentos de abrirlo y dos columnas de pequeñas muescas.",
+    "ending": "Al girar las ruedas a 5432 salta un muelle. En el fondo hay un uno de latón y una invitación a la primera función del aprendiz como escapista."
+  },
+  {
+    "kind": "number",
+    "title": "La librería",
+    "symbol": "books.vertical",
+    "question": "Una imprenta numera todas las páginas desde la 1, sin ceros iniciales. Para ello usa 792 dígitos en total. ¿Cuántas páginas tiene el libro?",
+    "hints": [
+      "Separa números de una, dos y tres cifras.",
+      "Las primeras 99 páginas consumen 189 dígitos."
+    ],
+    "explanation": "Quedan 603 dígitos para 201 páginas de tres cifras. Sumando las primeras 99 hay 300 páginas.",
+    "solution": [
+      3,
+      0,
+      0
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 61,
+    "scene": "Un coleccionista devuelve un libro de 296 páginas porque el relato acaba a mitad de una frase. La librera encuentra la factura de la imprenta. En aquella época cobraban por cada dígito impreso.",
+    "ending": "La edición tenía 300 páginas. Las cuatro últimas siguen dentro de la cubierta trasera, pegadas por un poco de cola que se escapó al encuadernarla."
+  },
+  {
+    "kind": "lights",
+    "title": "El viejo teatro",
+    "symbol": "lightbulb",
+    "question": "Apaga todas las luces en 8 toques o menos. Al tocar una casilla, cambian de estado esa luz y sus vecinas horizontales y verticales.",
+    "hints": [
+      "Pulsar dos veces la misma casilla anula el efecto. El orden de los toques da igual.",
+      "Prueba en C1. Después de resolver la primera fila de toques, pulsa debajo de cada luz que siga encendida en la fila anterior."
+    ],
+    "explanation": "Cada luz encendida debe cambiar un número impar de veces. Las apagadas, un número par. Pulsa C1 → A3 → B3 → C3 → E3 → E4 → C5 → E5.",
+    "solution": [
+      2,
+      10,
+      11,
+      12,
+      14,
+      19,
+      22,
+      24
+    ],
+    "size": 5,
+    "data": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "target": [
+      8
+    ],
+    "options": [],
+    "id": 62,
+    "scene": "Después de la última función, las luces del patio de butacas se encendieron solas. El tramoyista oye aplausos cada vez que intenta apagarlas. Prueba la vieja consola desde la cabina.",
+    "ending": "Al apagarse la sala, suenan los aplausos. Bajo la consola gira una cinta con la ovación de la noche del estreno. La dejó instalada el antiguo director."
+  },
+  {
+    "kind": "number",
+    "title": "El tren y el túnel",
+    "symbol": "tram",
+    "question": "Un tren de velocidad constante tarda 9 segundos en pasar por completo ante un poste y 27 en cruzar por completo un túnel de 360 metros, desde que entra la cabeza hasta que sale la cola. ¿Cuántos metros mide el tren?",
+    "hints": [
+      "Al pasar ante el poste recorre su propia longitud.",
+      "Resta los tiempos para aislar los 360 metros."
+    ],
+    "explanation": "Recorre 360 metros en 18 segundos. A 20 metros por segundo, en los nueve segundos del poste avanza 180 metros.",
+    "solution": [
+      1,
+      8,
+      0
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 63,
+    "scene": "El informe del maquinista dice que todo el tren cabía en un apartadero de 170 metros. Una cámara filmó su paso ante un poste y después por un túnel. Comprueba si decía la verdad.",
+    "ending": "Sobresalían diez metros. Ahora se entiende la foto del guardabarreras, en la que asoma por la curva la luz roja del último vagón."
+  },
+  {
+    "kind": "coins",
+    "title": "La caja fuerte",
+    "symbol": "scalemass",
+    "question": "Escoge exactamente 5 fichas que sumen 51. Puedes usar cada ficha una sola vez.",
+    "hints": [
+      "Resta del objetivo la ficha que quieras probar. ¿Puedes formar el resto con las fichas que te quedan?",
+      "Incluye la ficha de 5. Quedan 46 puntos por reunir."
+    ],
+    "explanation": "La única combinación es 5 + 8 + 18 + 13 + 7 = 51.",
+    "solution": [
+      6,
+      0,
+      1,
+      4,
+      7
+    ],
+    "size": 0,
+    "data": [
+      8,
+      18,
+      37,
+      38,
+      13,
+      15,
+      5,
+      7,
+      25,
+      28
+    ],
+    "target": [
+      5,
+      51
+    ],
+    "options": [],
+    "id": 64,
+    "scene": "La caja fuerte del casino tiene una ranura para fichas en lugar de cerradura. El dueño dejó grabado el importe de su última apuesta y cinco círculos en el terciopelo.",
+    "ending": "Las cinco fichas liberan el pestillo. Dentro hay una ficha de madera tallada a mano. Fue la primera que ganó el dueño cuando el casino era una mesa en la calle."
+  },
+  {
+    "kind": "number",
+    "title": "Los seis asientos",
+    "symbol": "person.3",
+    "question": "Seis amigos se sientan en una mesa redonda. ¿De cuántas maneras pueden hacerlo si Inés y Leo no quieren quedar juntos? Girar la mesa no cambia la disposición, reflejarla sí.",
+    "hints": [
+      "Fija a Inés en un asiento para evitar contar giros.",
+      "Quedan tres sitios posibles para Leo."
+    ],
+    "explanation": "Fijada Inés, Leo tiene tres opciones. Los otros cuatro pueden ordenarse de 24 formas. Son 3 × 24 = 72.",
+    "solution": [
+      7,
+      2
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 65,
+    "scene": "El anfitrión guarda 73 fotografías de cenas distintas. Dice que sus invitados nunca repitieron la misma disposición y que dos de ellos, enemistados, jamás se sentaron juntos.",
+    "ending": "Solo hay 72 disposiciones posibles. Encuentras las dos fotos que coinciden. Al girar una, ves que también coinciden las arrugas del mantel. Es la misma cena."
+  },
+  {
+    "kind": "trail",
+    "title": "La galería secreta",
+    "symbol": "point.topleft.down.to.point.bottomright.curvepath",
+    "question": "Desde el punto de partida, recorre todas las casillas libres una sola vez. Termina en la bandera. Toca la siguiente casilla en horizontal o vertical. Las cruces bloquean el paso.",
+    "hints": [
+      "Reserva una salida para cada rincón. Si entras en una zona y cierras el paso de vuelta, tendrás que acabar allí.",
+      "El recorrido empieza así: B5 → C5 → C4 → C3 → D3 → D2 → C2 → B2."
+    ],
+    "explanation": "Para no aislar ninguna casilla, sigue este recorrido: B5 → C5 → C4 → C3 → D3 → D2 → C2 → B2 → A2 → A1 → B1 → C1 → D1 → E1 → F1 → F2 → F3 → E3 → E4 → D4 → D5 → D6 → C6 → B6 → A6 → A5.",
+    "solution": [
+      26,
+      20,
+      14,
+      15,
+      9,
+      8,
+      7,
+      6,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      11,
+      17,
+      16,
+      22,
+      21,
+      27,
+      33,
+      32,
+      31,
+      30,
+      24
+    ],
+    "size": 6,
+    "data": [
+      10,
+      12,
+      13,
+      18,
+      19,
+      23,
+      28,
+      29,
+      34,
+      35
+    ],
+    "target": [
+      25,
+      24
+    ],
+    "options": [],
+    "id": 66,
+    "scene": "Al retirar un tapiz aparece un plano de la galería. Cada losa sana acciona un pestillo distinto y una segunda pisada vuelve a cerrarlo. La marca del cantero señala la salida.",
+    "ending": "La pared cede al pisar la última losa. En la otra cara del tapiz, ahora iluminada desde atrás, aparece bordado el mismo recorrido que acabas de hacer."
+  },
+  {
+    "kind": "number",
+    "title": "El cajón de calcetines",
+    "symbol": "basket",
+    "question": "En un cajón hay 10 calcetines de cada uno de cuatro colores. ¿Cuántos hay que sacar a oscuras como mínimo para garantizar tres pares en total? Cada par debe ser del mismo color, pero los tres pares pueden ser de colores distintos.",
+    "hints": [
+      "Separa los pares ya formados de los calcetines sueltos.",
+      "Puedes tener dos pares completos y un calcetín suelto de cada color."
+    ],
+    "explanation": "Con ocho podrías tener 5, 1, 1 y 1, solo dos pares. Con nueve y como máximo cuatro sueltos, necesariamente hay al menos tres pares.",
+    "solution": [
+      9
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 67,
+    "scene": "En la lavandería del hotel prometen que, incluso durante un apagón, siempre pueden preparar tres pares para los huéspedes con una sola extracción. La encargada quiere fijar una cantidad segura.",
+    "ending": "Con nueve basta. Al revisar las bolsas de ocho que preparaba el turno de noche encuentras una con cinco negros y tres de colores distintos. De ahí las quejas."
+  },
+  {
+    "kind": "line",
+    "title": "Turnos de guardia",
+    "symbol": "person.3",
+    "question": "Ordena de izquierda a derecha, del primer puesto al último.\n• Entre Félix y Bruno hay una sola persona.\n• Dani no está en los extremos.\n• Dani y Cora no van juntos.\n• Cora va justo antes que Eva.\n• Alba va justo antes que Bruno.\n• Bruno está tan cerca del inicio como Dani del final.",
+    "hints": [
+      "Agrupa a quienes van seguidos. Prueba a mover el bloque sin cambiar su orden.",
+      "Cora ocupa el primer puesto y Félix, el último."
+    ],
+    "explanation": "El único orden que cumple todas las pistas es Cora → Eva → Dani → Alba → Bruno → Gala → Félix.",
+    "solution": [
+      2,
+      4,
+      3,
+      0,
+      1,
+      6,
+      5
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [
+      "Alba",
+      "Bruno",
+      "Cora",
+      "Dani",
+      "Eva",
+      "Félix",
+      "Gala"
+    ],
+    "id": 68,
+    "scene": "Alguien cambió la bandera del castillo durante el cuarto turno. El viento se llevó la hoja de guardias. Cada centinela recuerda un detalle de la noche y todos coinciden en que nadie hizo dos turnos.",
+    "ending": "Alba estaba de guardia. Cuando le preguntas por la bandera, señala el tendedero. La original se manchó de hollín y la sustituyó por su sábana de rayas."
+  },
+  {
+    "kind": "number",
+    "title": "El puente de niebla",
+    "symbol": "flashlight.on.fill",
+    "question": "Cuatro personas tardan 1, 2, 7 y 10 minutos en cruzar un puente. Solo caben dos a la vez y deben llevar la única linterna en cada cruce. Una pareja tarda lo que la más lenta. ¿Cuál es el mínimo total de minutos para pasar todos al otro lado?",
+    "hints": [
+      "Conviene que las dos más lentas compartan trayecto.",
+      "Envía primero a las dos más rápidas y haz volver a la de un minuto."
+    ],
+    "explanation": "Cruzan 1 y 2, vuelve 1, cruzan 7 y 10, vuelve 2, cruzan 1 y 2. Son 2 + 1 + 10 + 2 + 2 = 17 minutos. Llevar a los lentos por separado costaría al menos 21.",
+    "solution": [
+      1,
+      7
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 69,
+    "scene": "El barquero asegura que cuatro viajeros tuvieron que cruzar el río en su barca. Según él, los dieciocho minutos entre el cierre de la posada y la salida del tren no bastaban para cruzar a pie.",
+    "ending": "Pudieron llegar con un minuto de sobra. El billete que el barquero presentaba como prueba del viaje aún conserva las dos mitades sin cortar."
+  },
+  {
+    "kind": "jars",
+    "title": "La fuente de cobre",
+    "symbol": "drop",
+    "question": "Consigue exactamente 6 litros en cualquier jarra. Toca primero el origen y luego el destino. El agua pasa hasta que se vacía una o se llena la otra. No puedes tirar ni añadir agua.",
+    "hints": [
+      "Crea una pequeña diferencia entre dos cantidades. Aprovecha el espacio que queda en una jarra a medio llenar para medir lo que viertes.",
+      "Empieza con estos trasvases: A → B, B → C, C → A, B → C, C → A."
+    ],
+    "explanation": "Puedes conseguirlo en 15 trasvases. A → B, B → C, C → A, B → C, C → A, B → C, A → B, B → C, C → A, B → C, C → A, B → C, A → B, B → C, C → A.",
+    "solution": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      0,
+      1,
+      2,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      1,
+      2,
+      2,
+      0,
+      1,
+      2,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      1,
+      2,
+      2,
+      0
+    ],
+    "size": 0,
+    "data": [
+      17,
+      12,
+      5
+    ],
+    "target": [
+      6
+    ],
+    "options": [],
+    "id": 70,
+    "scene": "Una fuente lleva décadas muda. En la taza de cobre, bajo una costra de cal, aparece una instrucción sobre el volumen de agua que hay que verter de una vez para despertar al pez de bronce.",
+    "ending": "El peso del agua inclina la taza. El pez abre la boca y expulsa una vieja moneda que bloqueaba el surtidor. Detrás sale un chorro de agua helada."
+  },
+  {
+    "kind": "number",
+    "title": "El mosaico diagonal",
+    "symbol": "square.split.diagonal",
+    "question": "Sobre una pared de 15 baldosas de ancho y 9 de alto trazas una diagonal entre esquinas opuestas. ¿Cuántas baldosas atraviesa por su interior? Tocar solo una esquina no cuenta.",
+    "hints": [
+      "Cada vez que cruzas una línea entras en una baldosa nueva, salvo cruces simultáneos.",
+      "Divide la diagonal en tres tramos idénticos de 5 por 3."
+    ],
+    "explanation": "En cada tramo cruzas cuatro líneas verticales y dos horizontales sin coincidencias internas. Con la baldosa inicial son siete por tramo, 21 en total.",
+    "solution": [
+      2,
+      1
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 71,
+    "scene": "Una grieta finísima recorre la pared del vestíbulo de esquina a esquina. El contratista quiere sustituir 23 baldosas. El seguro solo cubre aquellas que la grieta corta por dentro.",
+    "ending": "Hay 21 baldosas atravesadas. En dos cruces de juntas, el contratista había contado también una baldosa a la que la grieta apenas rozaba una esquina."
+  },
+  {
+    "kind": "ice",
+    "title": "El mar de cristal",
+    "symbol": "snowflake",
+    "question": "Llega a la bandera en 10 deslizamientos o menos. Toca uno de los destinos señalados. Solo te detienen los bordes y las rocas. Pasar por la bandera sin parar no cuenta.",
+    "hints": [
+      "Trabaja desde la bandera hacia atrás. ¿Contra qué obstáculo puedes frenar para quedarte justo en ella?",
+      "Empieza por A7 → E7 → E4."
+    ],
+    "explanation": "Una ruta mínima, indicando dónde frenar en cada turno: A6 → A7 → E7 → E4 → B4 → B1 → G1 → G2 → A2 → A3 → D3.",
+    "solution": [
+      42,
+      46,
+      25,
+      22,
+      1,
+      6,
+      13,
+      7,
+      14,
+      17
+    ],
+    "size": 7,
+    "data": [
+      0,
+      18,
+      19,
+      20,
+      21,
+      27,
+      29,
+      34,
+      36,
+      37,
+      40,
+      47
+    ],
+    "target": [
+      35,
+      17,
+      10
+    ],
+    "options": [],
+    "id": 72,
+    "scene": "Un cuaderno rojo yace en el hielo entre las rocas. Desde la orilla alcanzas a leer tu nombre en la tapa. El guía te presta un patín de rescate con un gancho y diez impulsos de cuerda.",
+    "ending": "Recoges el cuaderno y reconoces la letra de tu abuelo. En la última página dibujó la costa antes de que se helara y marcó el lugar exacto donde lo perdiste de niño."
+  },
+  {
+    "kind": "number",
+    "title": "El billete borrado",
+    "symbol": "ticket",
+    "question": "Un billete lleva un número de tres cifras distintas. La suma de sus cifras es 15. Al invertirlo, el número disminuye en 396. La cifra central es la menor de las tres. ¿Cuál es el menor número posible?",
+    "hints": [
+      "La diferencia al invertir solo depende de los extremos.",
+      "La centena supera en 4 a la unidad. Prueba unidades de menor a mayor."
+    ],
+    "explanation": "Si la unidad es u, la centena es u + 4 y el centro es 11 − 2u. Para que el centro sea menor que u, la unidad mínima es 4. Resulta 834.",
+    "solution": [
+      8,
+      3,
+      4
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 73,
+    "scene": "En la consigna del puerto hay varios paquetes sin reclamar. El tuyo corresponde al menor número de billete que cumpla las anotaciones del taquillero. La lluvia borró las tres cifras de tu copia.",
+    "ending": "En el paquete 834 está tu maleta. El número 438, escrito por error en la etiqueta de la otra asa, explica por qué acabó en el estante equivocado."
+  },
+  {
+    "kind": "pegs",
+    "title": "Piedras de río",
+    "symbol": "circle.hexagongrid",
+    "question": "Deja una sola ficha en la casilla de la estrella. Toca una ficha y después un hueco a dos pasos, en horizontal o vertical. Debes saltar sobre otra ficha, que se retira.",
+    "hints": [
+      "Piensa en el último salto hacia la estrella. Evita dejar una ficha aislada lejos de las demás.",
+      "Prueba estos primeros saltos: D4 → B4, A1 → C1, C1 → E1."
+    ],
+    "explanation": "Una solución, con el origen y el destino de cada salto: D4 → B4, A1 → C1, C1 → E1, B2 → D2, D3 → B3, B4 → B2, A2 → C2, E1 → E3, C2 → E2, E2 → E4.",
+    "solution": [
+      18,
+      16,
+      0,
+      2,
+      2,
+      4,
+      6,
+      8,
+      13,
+      11,
+      16,
+      6,
+      5,
+      7,
+      4,
+      14,
+      7,
+      9,
+      9,
+      19
+    ],
+    "size": 5,
+    "data": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      7,
+      9,
+      12,
+      13,
+      17,
+      18
+    ],
+    "target": [
+      19
+    ],
+    "options": [],
+    "id": 74,
+    "scene": "El puente de piedra oculta una compuerta. Sobre el pretil hay guijarros encajados en huecos y una estrella tallada. Un niño del pueblo recuerda que su abuelo abría la compuerta jugando.",
+    "ending": "Al apoyar el último guijarro oyes un chapoteo. Baja el nivel del agua y aparece una escalera que lleva al antiguo lavadero del pueblo."
+  },
+  {
+    "kind": "number",
+    "title": "La carrera circular",
+    "symbol": "figure.run",
+    "question": "Dos corredores parten juntos de la misma línea y corren en el mismo sentido. Dan una vuelta en 72 y 90 segundos respectivamente. Corren sin parar a velocidad constante. ¿Cuántas vueltas habrá completado el más rápido cuando alcance por primera vez al otro por detrás?",
+    "hints": [
+      "Cuando lo alcance llevará exactamente una vuelta de ventaja.",
+      "En cada vuelta rápida el otro recorre cuatro quintos de vuelta."
+    ],
+    "explanation": "Gana un quinto de vuelta cada vez. Al completar cinco vueltas, el otro ha hecho cuatro.",
+    "solution": [
+      5
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 75,
+    "scene": "Un fotógrafo ha captado a los dos favoritos juntos en la línea de salida. Detrás de ellos se ve el cuentavueltas apagado. El más lento asegura que la foto es del primer doblaje.",
+    "ending": "Si era el primer doblaje, el más rápido ya había dado cinco vueltas. Al ampliar la foto distingues cinco marcas de tiza en su dorsal, una por cada paso por meta."
+  },
+  {
+    "kind": "mosaic",
+    "title": "Libros de cuentas",
+    "symbol": "square.grid.3x3",
+    "question": "Marca números hasta que la suma de cada fila y cada columna coincida con su objetivo en el margen. Cada número marcado cuenta en ambas direcciones.",
+    "hints": [
+      "Busca una línea con una sola combinación posible. Si una cifra supera el objetivo, puedes descartarla.",
+      "En la primera fila marca solo E1."
+    ],
+    "explanation": "Al cruzar las sumas de filas y columnas solo queda una selección: E1, D2, E2, A3, C3, D3, E3, C4, D4, A5, B5, D5.",
+    "solution": [
+      4,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      17,
+      18,
+      20,
+      21,
+      23
+    ],
+    "size": 5,
+    "data": [
+      4,
+      2,
+      6,
+      1,
+      4,
+      3,
+      2,
+      6,
+      5,
+      4,
+      5,
+      2,
+      4,
+      1,
+      2,
+      2,
+      2,
+      1,
+      3,
+      3,
+      2,
+      5,
+      6,
+      3,
+      4
+    ],
+    "target": [
+      4,
+      9,
+      12,
+      4,
+      10,
+      7,
+      5,
+      5,
+      12,
+      10
+    ],
+    "options": [],
+    "id": 76,
+    "scene": "Dos hermanos heredaron una librería y un libro de caja lleno de tachones. Los importes siguen intactos. Las sumas del margen son lo único que permite distinguir las ventas reales de los pedidos anulados.",
+    "ending": "Al separar las ventas, todos los pedidos anulados llevan la misma dirección. Es la de la librería. Su padre reservaba con otro nombre los libros que quería leer."
+  },
+  {
+    "kind": "number",
+    "title": "Entre dos dados",
+    "symbol": "dice",
+    "question": "Lanzas dos dados normales e independientes. Te dicen con certeza que al menos uno ha salido 6. Entre los resultados ordenados compatibles con esa información, ¿cuántos suman más de 9?",
+    "hints": [
+      "Cuenta por separado los casos en que el primer dado es 6 y los que tienen un 6 en el segundo.",
+      "El doble seis aparece en ambas listas."
+    ],
+    "explanation": "Sirven (6,4), (6,5), (6,6), (4,6) y (5,6). Hay cinco resultados distintos.",
+    "solution": [
+      5
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 77,
+    "scene": "El dueño de una tómbola promete que su vitrina muestra todas las tiradas premiadas con un seis. Hay cuatro fotos. Reconoces el dado rojo a la izquierda y el blanco a la derecha.",
+    "ending": "Debería haber cinco fotos. Falta la del doble seis. Al retirar el cartel del premio mayor encuentras la foto pegada detrás, con el nombre de la ganadora."
+  },
+  {
+    "kind": "queens",
+    "title": "La noche de las reinas",
+    "symbol": "crown",
+    "question": "Coloca 7 reinas, una por fila y por columna. No pueden compartir ninguna diagonal, ni siquiera a distancia. Las cruces son casillas prohibidas y no cortan las diagonales.",
+    "hints": [
+      "Prueba primero en la fila con menos huecos. Cada reina descarta una columna entera y dos diagonales.",
+      "La primera fila lleva una reina en G1."
+    ],
+    "explanation": "La única colocación con columnas y diagonales distintas es G1, D2, A3, E4, B5, F6, C7.",
+    "solution": [
+      6,
+      10,
+      14,
+      25,
+      29,
+      40,
+      44
+    ],
+    "size": 7,
+    "data": [
+      0,
+      46,
+      21,
+      27,
+      23,
+      7,
+      1,
+      48,
+      20,
+      45,
+      4,
+      24,
+      35,
+      39
+    ],
+    "target": [
+      7
+    ],
+    "options": [],
+    "id": 78,
+    "scene": "En un jardín de espejos, siete estatuas coronadas proyectan sombras que se confunden con los senderos. La jardinera dice que hay una puerta detrás de una de ellas. Separa sus líneas de visión.",
+    "ending": "Cuando las sombras dejan de cruzarse, una sigue partida en dos. La rendija que la corta dibuja el contorno de la puerta, oculta bajo la hiedra."
+  },
+  {
+    "kind": "number",
+    "title": "La isla de los veraces",
+    "symbol": "bubble.left.and.bubble.right",
+    "question": "En una isla cada persona siempre miente o siempre dice la verdad. A dice «B miente». B dice «C y D son del mismo tipo». C dice «A dice la verdad». D dice «Exactamente dos de los cuatro mienten». ¿Cuántos dicen la verdad?",
+    "hints": [
+      "A y C son del mismo tipo. B es del contrario.",
+      "Si A mintiera, B sería veraz y D sería del mismo tipo que C."
+    ],
+    "explanation": "Si A miente, también mienten C y D, y solo B dice la verdad. Si A fuese veraz, C también lo sería y B mentiría, por lo que D mentiría. Eso dejaría justo dos mentirosos y haría verdadera la frase de D, una contradicción.",
+    "solution": [
+      1
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 79,
+    "scene": "Cuatro isleños te ofrecen guiarte hasta un pecio. El capitán lleva provisiones para dos guías y se niega a embarcar a nadie que pueda mentir. Averigua cuántos son de fiar.",
+    "ending": "Solo B puede ir a bordo. Antes de partir te advierte que el pecio está en tierra firme. Al bajar la marea descubres el casco entre las dunas."
+  },
+  {
+    "kind": "code",
+    "title": "Clave del telégrafo",
+    "symbol": "lock",
+    "question": "Deduce la clave de 4 cifras distintas del 1 al 8. Para cada intento, «Bien» indica cifras en su sitio y «Fuera», cifras correctas en otro lugar. Los recuentos son exactos.",
+    "hints": [
+      "Suma las dos columnas de cada intento para saber cuántas cifras de esa fila aparecen en la clave.",
+      "La primera cifra es 4. Táchala de los recuentos de cada intento que la incluya."
+    ],
+    "explanation": "La única clave compatible es 4615. Comprueba los aciertos de cada fila contando primero las posiciones exactas y luego las demás coincidencias.",
+    "solution": [
+      4,
+      6,
+      1,
+      5
+    ],
+    "size": 4,
+    "data": [
+      1,
+      5,
+      4,
+      8,
+      0,
+      3,
+      2,
+      6,
+      4,
+      8,
+      1,
+      1,
+      4,
+      5,
+      1,
+      8,
+      2,
+      1
+    ],
+    "target": [
+      8
+    ],
+    "options": [],
+    "id": 80,
+    "scene": "El telégrafo del puerto lleva una hora repitiendo el mismo aviso. Para imprimirlo hay que identificar la estación emisora. En el registro quedan las claves que probó la operadora antes de irse.",
+    "ending": "Con el 4615 la máquina escupe una tira de papel. «Por favor, suelten la tecla». Bajo la palanca de la estación vecina se había quedado atrapado un botón."
+  },
+  {
+    "kind": "number",
+    "title": "Las cajas del puerto",
+    "symbol": "shippingbox",
+    "question": "Al agrupar las cajas del muelle de 5 en 5 sobran 4. De 7 en 7 sobran 6 y de 9 en 9 sobran 8. Hay más de 400 y menos de 800. ¿Cuántas hay?",
+    "hints": [
+      "Todos los restos se quedan a uno de completar un grupo.",
+      "Con una caja extra, el total sería múltiplo de 5, 7 y 9."
+    ],
+    "explanation": "El mínimo común múltiplo es 315. En el intervalo buscado solo cabe 630. Retira la caja extra y quedan 629.",
+    "solution": [
+      6,
+      2,
+      9
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 81,
+    "scene": "Tres capataces hicieron inventario del mismo cargamento por separado. Sus hojas se mojaron y solo se leen los sobrantes de cada recuento. El manifiesto declara 630 cajas.",
+    "ending": "En el muelle hay 629. Buscas la que falta en la bodega y la encuentras abierta, convertida en una improvisada cuna para la camada de la gata del barco."
+  },
+  {
+    "kind": "lights",
+    "title": "Eclipse total",
+    "symbol": "lightbulb",
+    "question": "Apaga todas las luces en 11 toques o menos. Al tocar una casilla, cambian de estado esa luz y sus vecinas horizontales y verticales.",
+    "hints": [
+      "Pulsar dos veces la misma casilla anula el efecto. El orden de los toques da igual.",
+      "Prueba en A1. Después de resolver la primera fila de toques, pulsa debajo de cada luz que siga encendida en la fila anterior."
+    ],
+    "explanation": "Cada luz encendida debe cambiar un número impar de veces. Las apagadas, un número par. Pulsa A1 → B2 → C2 → E2 → C3 → E3 → D4 → E4 → A5 → B5 → C5.",
+    "solution": [
+      0,
+      6,
+      7,
+      9,
+      12,
+      14,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "size": 5,
+    "data": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "target": [
+      11
+    ],
+    "options": [],
+    "id": 82,
+    "scene": "Durante el eclipse, una cámara del observatorio fotografió una segunda luna. La astrónoma sospecha de las luces del panel de control. Apágalas antes de repetir la toma.",
+    "ending": "En la nueva foto hay una sola luna. El reflejo de un piloto redondo en el cristal de la cúpula había engañado a la cámara."
+  },
+  {
+    "kind": "number",
+    "title": "Las dos esferas",
+    "symbol": "building.2",
+    "question": "Dos esferas idénticas se rompen al caer desde cierto piso o uno superior, y sobreviven sin daño por debajo. El primer piso peligroso puede ser cualquiera del 1 al 100, o ninguno. ¿Cuál es el mínimo número de lanzamientos que garantiza descubrirlo en el peor caso?",
+    "hints": [
+      "Tras romper una esfera solo puedes avanzar de piso en piso.",
+      "Con n intentos empieza en el piso n. Si sobrevive, avanza n − 1 pisos más, luego n − 2…"
+    ],
+    "explanation": "Con n intentos se cubren como máximo n + (n − 1) + … + 1 pisos. Tras cada salto quedan intentos para revisar su intervalo si se rompe la primera esfera. Con 13 cubres 91 pisos y con 14 cubres 105. Se necesitan 14.",
+    "solution": [
+      1,
+      4
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 83,
+    "scene": "Una fábrica asegura haber probado la resistencia de sus esferas en una torre de cien pisos. Ofrece una garantía para cualquier lote con solo trece lanzamientos y dos muestras. Examina la promesa.",
+    "ending": "Ni con la mejor estrategia bastan trece lanzamientos. El técnico abre su cuaderno y admite que eliminó de la prueba los nueve pisos superiores."
+  },
+  {
+    "kind": "coins",
+    "title": "Un trato de oro",
+    "symbol": "scalemass",
+    "question": "Escoge exactamente 6 fichas que sumen 154. Puedes usar cada ficha una sola vez.",
+    "hints": [
+      "Resta del objetivo la ficha que quieras probar. ¿Puedes formar el resto con las fichas que te quedan?",
+      "Incluye la ficha de 34. Quedan 120 puntos por reunir."
+    ],
+    "explanation": "La única combinación es 34 + 10 + 2 + 29 + 31 + 48 = 154.",
+    "solution": [
+      3,
+      10,
+      6,
+      9,
+      11,
+      0
+    ],
+    "size": 0,
+    "data": [
+      48,
+      69,
+      45,
+      34,
+      39,
+      63,
+      2,
+      60,
+      58,
+      29,
+      10,
+      31
+    ],
+    "target": [
+      6,
+      154
+    ],
+    "options": [],
+    "id": 84,
+    "scene": "Un orfebre recibió seis fichas a cambio de una pulsera. El cliente niega la compra. Si recuperas las fichas del pago entre las de la caja, podrás comparar las marcas del troquel.",
+    "ending": "Las seis tienen una diminuta media luna mordida en el canto. El mismo defecto aparece en el troquel que el cliente llevaba colgado del cuello."
+  },
+  {
+    "kind": "number",
+    "title": "El tablero mutilado",
+    "symbol": "square.grid.3x3",
+    "question": "A un tablero de ajedrez de 8 × 8 le quitas dos esquinas diagonalmente opuestas. ¿Cuál es el máximo de fichas de dominó de 1 × 2 que caben sin solaparse ni salir del tablero, alineadas con la cuadrícula?",
+    "hints": [
+      "No basta con dividir el área entre dos.",
+      "Ambas esquinas tienen el mismo color. Cada ficha cubre una casilla de cada color."
+    ],
+    "explanation": "Solo quedan 30 casillas de uno de los colores. Caben 30 fichas, cuatro horizontales en cada fila interior y tres en cada fila extrema.",
+    "solution": [
+      3,
+      0
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 85,
+    "scene": "Una artista presenta una foto de un tablero al que faltan dos esquinas. Afirma que cubrió todo lo demás con 31 fichas de dominó. El jurado sospecha que una de ellas está trucada.",
+    "ending": "Solo caben 30 fichas enteras. Sigues las juntas en la fotografía y descubres dos medias fichas separadas, pintadas para que parezcan parte de las vecinas."
+  },
+  {
+    "kind": "trail",
+    "title": "El laberinto de sal",
+    "symbol": "point.topleft.down.to.point.bottomright.curvepath",
+    "question": "Desde el punto de partida, recorre todas las casillas libres una sola vez. Termina en la bandera. Toca la siguiente casilla en horizontal o vertical. Las cruces bloquean el paso.",
+    "hints": [
+      "Reserva una salida para cada rincón. Si entras en una zona y cierras el paso de vuelta, tendrás que acabar allí.",
+      "El recorrido empieza así: C4 → D4 → D5 → C5 → C6 → B6 → A6 → A5 → B5 → B4."
+    ],
+    "explanation": "Para no aislar ninguna casilla, sigue este recorrido: C4 → D4 → D5 → C5 → C6 → B6 → A6 → A5 → B5 → B4 → A4 → A3 → B3 → B2 → A2 → A1 → B1 → C1 → D1 → D2 → D3 → E3 → E2 → F2 → F3 → F4 → F5 → F6 → E6 → E5.",
+    "solution": [
+      21,
+      27,
+      26,
+      32,
+      31,
+      30,
+      24,
+      25,
+      19,
+      18,
+      12,
+      13,
+      7,
+      6,
+      0,
+      1,
+      2,
+      3,
+      9,
+      15,
+      16,
+      10,
+      11,
+      17,
+      23,
+      29,
+      35,
+      34,
+      28
+    ],
+    "size": 6,
+    "data": [
+      4,
+      5,
+      8,
+      14,
+      22,
+      33
+    ],
+    "target": [
+      20,
+      28
+    ],
+    "options": [],
+    "id": 86,
+    "scene": "El plano de una mina está trazado sobre una placa de sal. Cada cámara conserva una lámpara y el diario del minero dice que las encendió todas de camino a la salida, sin volver sobre sus pasos.",
+    "ending": "Al repetir su recorrido encuentras una inscripción en la última cámara. Las iniciales del minero aparecen junto a las de los compañeros que consiguió sacar de allí."
+  },
+  {
+    "kind": "number",
+    "title": "Los cuatro sobres",
+    "symbol": "envelope",
+    "question": "Cuatro cartas diferentes se reparten al azar entre sus cuatro sobres, una en cada uno. ¿Cuántos repartos hacen que ninguna carta esté en su sobre?",
+    "hints": [
+      "Sigue a cada carta hasta el sobre que ocupa y continúa con la carta que debía ir allí.",
+      "O bien se intercambian dos parejas, o bien las cuatro forman un ciclo."
+    ],
+    "explanation": "Hay tres maneras de emparejar las cartas para dos intercambios. En un ciclo de cuatro, fija la primera y ordena las otras tres de seis maneras. Total, nueve.",
+    "solution": [
+      9
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 87,
+    "scene": "Una secretaria sostiene que el reparto de cuatro cartas fue un accidente. Su jefe ha escrito ocho maneras de equivocarse en todas y asegura que la que ocurrió no figura en su lista.",
+    "ending": "Hay una novena posibilidad. Al dibujarla ves que coincide con el reparto de aquella mañana. La lista incompleta del jefe no demuestra que hubiera mala intención."
+  },
+  {
+    "kind": "line",
+    "title": "La gran final",
+    "symbol": "person.3",
+    "question": "Ordena de izquierda a derecha, del primer puesto al último.\n• Eva va antes que Dani.\n• Entre Félix y Gala hay una sola persona.\n• Dani va antes que Hugo.\n• Alba va justo antes que Bruno.\n• Félix está tan cerca del inicio como Alba del final.\n• Eva va justo antes que Félix.\n• Entre Félix y Dani hay una sola persona.",
+    "hints": [
+      "Agrupa a quienes van seguidos. Prueba a mover el bloque sin cambiar su orden.",
+      "Gala ocupa el primer puesto y Hugo, el último."
+    ],
+    "explanation": "El único orden que cumple todas las pistas es Gala → Eva → Félix → Cora → Dani → Alba → Bruno → Hugo.",
+    "solution": [
+      6,
+      4,
+      5,
+      2,
+      3,
+      0,
+      1,
+      7
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [
+      "Alba",
+      "Bruno",
+      "Cora",
+      "Dani",
+      "Eva",
+      "Félix",
+      "Gala",
+      "Hugo"
+    ],
+    "id": 88,
+    "scene": "Se ha borrado el nombre de quien cruzó la meta en quinto lugar. Ese puesto daba la última plaza para el campeonato. Reconstruye la llegada con las notas que conservaron los jueces.",
+    "ending": "Dani quedó quinto. Cuando le entregas la acreditación, saca del bolsillo una foto de su llegada. En el borde se ve a Alba, apenas un paso detrás."
+  },
+  {
+    "kind": "number",
+    "title": "El reloj perezoso",
+    "symbol": "clock",
+    "question": "Un reloj de doce horas pierde exactamente 5 minutos por cada hora real. Se ajusta al mediodía. ¿Cuántas horas reales pasarán hasta que sus dos agujas vuelvan a mostrar juntas la hora correcta por primera vez?",
+    "hints": [
+      "No necesita perder un día entero.",
+      "La esfera repite su posición cada 720 minutos de retraso."
+    ],
+    "explanation": "Para coincidir otra vez debe acumular 12 horas de retraso. A cinco minutos por hora real tarda 720 ÷ 5 = 144 horas.",
+    "solution": [
+      1,
+      4,
+      4
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 89,
+    "scene": "El anticuario presume de que, sin tocar su reloj averiado, lo vio marcar bien la hora dos mediodías seguidos. Tiene fotos de ambos momentos. Averigua cuánto tiempo separa realmente las tomas como mínimo.",
+    "ending": "Entre las fotos pasaron al menos seis días. En el cristal del reloj se refleja el mismo florero. En la segunda imagen, los capullos ya están abiertos."
+  },
+  {
+    "kind": "jars",
+    "title": "El último trasvase",
+    "symbol": "drop",
+    "question": "Consigue exactamente 16 litros en cualquier jarra. Toca primero el origen y luego el destino. El agua pasa hasta que se vacía una o se llena la otra. No puedes tirar ni añadir agua.",
+    "hints": [
+      "Crea una pequeña diferencia entre dos cantidades. Aprovecha el espacio que queda en una jarra a medio llenar para medir lo que viertes.",
+      "Empieza con estos trasvases: A → C, C → B, A → C, C → B, B → A, C → B, A → C."
+    ],
+    "explanation": "Puedes conseguirlo en 21 trasvases. A → C, C → B, A → C, C → B, B → A, C → B, A → C, C → B, A → C, C → B, B → A, C → B, A → C, C → B, B → A, C → B, A → C, C → B, A → C, C → B, B → A.",
+    "solution": [
+      0,
+      2,
+      2,
+      1,
+      0,
+      2,
+      2,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      2,
+      2,
+      1,
+      0,
+      2,
+      2,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      2,
+      2,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      2,
+      2,
+      1,
+      0,
+      2,
+      2,
+      1,
+      1,
+      0
+    ],
+    "size": 0,
+    "data": [
+      23,
+      14,
+      9
+    ],
+    "target": [
+      16
+    ],
+    "options": [],
+    "id": 90,
+    "scene": "En el molino hay una trampilla unida a un cubo por una polea. Para dejarla en equilibrio debes cargar el cubo con la cantidad exacta de agua que anotó la molinera. Mídela primero en las jarras.",
+    "ending": "La trampilla se queda suspendida a media altura. En el canto, invisible cuando está abierta o cerrada, aparece la receta del pan que hizo famoso al molino."
+  },
+  {
+    "kind": "choice",
+    "title": "La moneda del rey",
+    "symbol": "centsign.circle",
+    "question": "Hay 100 monedas en una fila. Dos jugadores alternan turnos y en cada turno retiran 1, 3 o 4 monedas. Gana quien se lleva la última. Ambos juegan de forma óptima. ¿Cuántas monedas debes retirar al empezar para asegurar la victoria?",
+    "hints": [
+      "Anota las cantidades con las que pierde quien empieza, comenzando por 0.",
+      "Las primeras posiciones perdedoras son 0, 2, 7 y 9. Busca un ciclo de siete."
+    ],
+    "explanation": "Pierde quien recibe una cantidad con resto 0 o 2 al dividir por 7. Desde esos restos todos los movimientos salen del grupo, y desde cualquier otro resto se puede volver a él. Como 100 deja resto 2, no hay salida ganadora.",
+    "solution": [
+      3
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [
+      "1",
+      "3",
+      "4",
+      "No puedo ganar"
+    ],
+    "id": 91,
+    "scene": "El rey ofrece su corona a quien lo venza en el juego de las monedas. Lleva años invicto y siempre concede al visitante el honor de empezar. Antes de tocar el oro, estudias esa cortesía.",
+    "ending": "Ahí estaba el truco. El rey siempre puede devolverte una posición perdedora. Le ofreces el honor de empezar y, por primera vez, aplaza la partida."
+  },
+  {
+    "kind": "ice",
+    "title": "A la deriva",
+    "symbol": "snowflake",
+    "question": "Llega a la bandera en 14 deslizamientos o menos. Toca uno de los destinos señalados. Solo te detienen los bordes y las rocas. Pasar por la bandera sin parar no cuenta.",
+    "hints": [
+      "Trabaja desde la bandera hacia atrás. ¿Contra qué obstáculo puedes frenar para quedarte justo en ella?",
+      "Empieza por F8 → G8 → G6 → H6."
+    ],
+    "explanation": "Una ruta mínima, indicando dónde frenar en cada turno: F4 → F8 → G8 → G6 → H6 → H7 → A7 → A4 → D4 → D2 → A2 → A1 → B1 → B5 → F5.",
+    "solution": [
+      61,
+      62,
+      46,
+      47,
+      55,
+      48,
+      24,
+      27,
+      11,
+      8,
+      0,
+      1,
+      33,
+      37
+    ],
+    "size": 8,
+    "data": [
+      2,
+      3,
+      5,
+      13,
+      14,
+      16,
+      21,
+      28,
+      30,
+      38,
+      41,
+      44,
+      59,
+      60,
+      63
+    ],
+    "target": [
+      29,
+      37,
+      14
+    ],
+    "options": [],
+    "id": 92,
+    "scene": "Desde el rompehielos divisas una balsa con una bandera roja entre los témpanos. Nadie responde a la radio. Guía el vehículo de rescate y consigue que se detenga justo a su lado.",
+    "ending": "En la balsa solo hay un altavoz y una libreta de prácticas. En la primera hoja, el capitán ha escrito tu nombre. Acabas de superar su examen de rescate."
+  },
+  {
+    "kind": "number",
+    "title": "La última matrícula",
+    "symbol": "car",
+    "question": "Una matrícula de cuatro cifras empieza por una cifra distinta de cero. Al multiplicar su número por 4, se obtiene el número escrito al revés, también de cuatro cifras. ¿Cuál es la matrícula?",
+    "hints": [
+      "La primera cifra solo puede ser 1 o 2. Como también es la última del producto, es par.",
+      "Debe empezar por 2 y terminar en 8. Estudia las llevadas al multiplicar por 4."
+    ],
+    "explanation": "Los extremos son 2 y 8. El 8 genera una llevada de 3. La segunda cifra no puede pasar de 2 para no llevar al millar, y debe ser impar porque recibe esa llevada en el producto. Es 1. Probando la cifra restante resulta 2178 × 4 = 8712.",
+    "solution": [
+      2,
+      1,
+      7,
+      8
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 93,
+    "scene": "Dos testigos anotaron la matrícula de un coche que salió del garaje al amanecer. Uno leyó las cifras en el orden equivocado. El otro recuerda una relación curiosa entre los dos números.",
+    "ending": "Pides la ficha del 2178. El dueño reconoce el coche en la foto y señala el detalle que confundió al primer testigo. La matrícula estaba reflejada en el escaparate."
+  },
+  {
+    "kind": "pegs",
+    "title": "La última estrella",
+    "symbol": "circle.hexagongrid",
+    "question": "Deja una sola ficha en la casilla de la estrella. Toca una ficha y después un hueco a dos pasos, en horizontal o vertical. Debes saltar sobre otra ficha, que se retira.",
+    "hints": [
+      "Piensa en el último salto hacia la estrella. Evita dejar una ficha aislada lejos de las demás.",
+      "Prueba estos primeros saltos: E6 → E4, F6 → F4, A6 → A4, D4 → D2."
+    ],
+    "explanation": "Una solución, con el origen y el destino de cada salto: E6 → E4, F6 → F4, A6 → A4, D4 → D2, F4 → D4, B5 → B3, C3 → A3, A4 → A2, C1 → C3, A2 → C2, C3 → C1, B1 → D1, D1 → D3, D4 → D2.",
+    "solution": [
+      34,
+      22,
+      35,
+      23,
+      30,
+      18,
+      21,
+      9,
+      23,
+      21,
+      25,
+      13,
+      14,
+      12,
+      18,
+      6,
+      2,
+      14,
+      6,
+      8,
+      14,
+      2,
+      1,
+      3,
+      3,
+      15,
+      21,
+      9
+    ],
+    "size": 6,
+    "data": [
+      1,
+      2,
+      7,
+      8,
+      14,
+      15,
+      19,
+      21,
+      24,
+      25,
+      28,
+      29,
+      30,
+      34,
+      35
+    ],
+    "target": [
+      9
+    ],
+    "options": [],
+    "id": 94,
+    "scene": "Un planetario de bolsillo guarda la posición de una estrella que ya no aparece en los mapas. La única forma de abrirlo es ir retirando astros hasta dejar uno sobre la marca del cielo perdido.",
+    "ending": "Cuando encajas el último astro se abre la esfera. En el interior hay un dibujo del cielo y una fecha. La estrella perdida era un cometa que solo pasó por allí una vez."
+  },
+  {
+    "kind": "number",
+    "title": "Un banquete imposible",
+    "symbol": "fork.knife",
+    "question": "Nueve comensales se sientan en una mesa circular con asientos fijos. Cada uno elige a la vez el pan de su izquierda o el de su derecha. Hay un pan entre cada pareja de vecinos. ¿En cuántas de las 512 elecciones conjuntas quedan exactamente dos panes sin elegir?",
+    "hints": [
+      "Un pan sin elegir aparece cuando los dos vecinos se alejan de él.",
+      "Dos panes vacíos implican dos con doble demanda. Al recorrer la mesa hay cuatro cambios de sentido."
+    ],
+    "explanation": "Elige cuatro de las nueve fronteras para cambiar entre izquierda y derecha. Los cambios alternan dos huecos y dos conflictos. Hay 126 grupos de cuatro fronteras y dos sentidos de inicio. Total, 252.",
+    "solution": [
+      2,
+      5,
+      2
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 95,
+    "scene": "El maestro de ceremonias ve dos panes intactos y acusa a los invitados de haberse puesto de acuerdo. Según él, eso casi nunca ocurriría si cada cual eligiese por su cuenta y al azar.",
+    "ending": "Ocurre en 252 de las 512 elecciones, casi la mitad. El anfitrión retira la acusación. Mientras tanto, alguien se ha comido los dos panes de la discordia."
+  },
+  {
+    "kind": "mosaic",
+    "title": "La cámara de ámbar",
+    "symbol": "square.grid.3x3",
+    "question": "Marca números hasta que la suma de cada fila y cada columna coincida con su objetivo en el margen. Cada número marcado cuenta en ambas direcciones.",
+    "hints": [
+      "Busca una línea con una sola combinación posible. Si una cifra supera el objetivo, puedes descartarla.",
+      "En la primera fila marca solo A1, B1, D1, F1."
+    ],
+    "explanation": "Al cruzar las sumas de filas y columnas solo queda una selección: A1, B1, D1, F1, B2, F2, A3, C3, A4, B4, F4, A5, B5, C5, E5, F5, B6, E6.",
+    "solution": [
+      0,
+      1,
+      3,
+      5,
+      7,
+      11,
+      12,
+      14,
+      18,
+      19,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      31,
+      34
+    ],
+    "size": 6,
+    "data": [
+      6,
+      5,
+      4,
+      5,
+      6,
+      5,
+      5,
+      7,
+      4,
+      7,
+      1,
+      4,
+      6,
+      1,
+      4,
+      1,
+      5,
+      5,
+      3,
+      7,
+      4,
+      4,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      5,
+      4,
+      7,
+      5,
+      1,
+      7,
+      5,
+      1
+    ],
+    "target": [
+      21,
+      11,
+      10,
+      11,
+      15,
+      10,
+      17,
+      27,
+      5,
+      5,
+      10,
+      14
+    ],
+    "options": [],
+    "id": 96,
+    "scene": "Tras el último panel de la cámara se distingue una mano. ¿Será una figura atrapada en el ámbar? Para ver a través del mosaico debes encender solo las piezas que admite cada circuito.",
+    "ending": "La mano tiene seis dedos. Al cambiar de ángulo descubres dos manos de cinco, talladas en capas distintas. Es la firma en relieve de los dos artesanos."
+  },
+  {
+    "kind": "number",
+    "title": "El último cofre",
+    "symbol": "lock",
+    "question": "Una fila de 12 cofres cerrados contiene exactamente 4 con oro. Sabes que no hay dos con oro juntos y que al menos uno de los dos extremos tiene oro. ¿Cuántas distribuciones distintas son posibles?",
+    "hints": [
+      "Cuenta primero sin la condición de los extremos y luego resta los casos que no la cumplen.",
+      "Reserva un hueco tras cada uno de los tres primeros cofres con oro. Esto reduce la fila de 12 a 9 posiciones útiles."
+    ],
+    "explanation": "Al comprimir los tres huecos obligatorios, eliges 4 de 9 posiciones, 126 formas. Si ambos extremos están vacíos, la misma cuenta en 10 cofres da 4 de 7, es decir, 35. Quedan 126 − 35 = 91.",
+    "solution": [
+      9,
+      1
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 97,
+    "scene": "La capitana trazó noventa planos distintos del tesoro y juró que ninguno mostraba el escondite real. Comprueba si, al descartar los noventa planos que cumplen sus reglas, quedaría una única posibilidad.",
+    "ending": "Hay 91 distribuciones posibles. Descartas las noventa de la capitana y solo queda un plano. En los cuatro cofres que señala, el oro sigue intacto."
+  },
+  {
+    "kind": "queens",
+    "title": "El consejo real",
+    "symbol": "crown",
+    "question": "Coloca 8 reinas, una por fila y por columna. No pueden compartir ninguna diagonal, ni siquiera a distancia. Las cruces son casillas prohibidas y no cortan las diagonales.",
+    "hints": [
+      "Prueba primero en la fila con menos huecos. Cada reina descarta una columna entera y dos diagonales.",
+      "La primera fila lleva una reina en C1."
+    ],
+    "explanation": "La única colocación con columnas y diagonales distintas es C1, G2, B3, H4, E5, A6, D7, F8.",
+    "solution": [
+      2,
+      14,
+      17,
+      31,
+      36,
+      40,
+      51,
+      61
+    ],
+    "size": 8,
+    "data": [
+      3,
+      16,
+      55,
+      30,
+      11,
+      34,
+      53,
+      54,
+      28,
+      38,
+      44,
+      62,
+      24,
+      60,
+      15,
+      26,
+      41,
+      8,
+      50,
+      23,
+      46
+    ],
+    "target": [
+      8
+    ],
+    "options": [],
+    "id": 98,
+    "scene": "El consejo se reúne en una sala donde cada palabra rebota en línea recta, incluso en diagonal. Ocho reinas quieren deliberar en privado. Los asientos tachados están rotos y el eco pasa por encima.",
+    "ending": "Al ocupar los ocho asientos, las reinas oyen por fin un susurro ajeno. Sale del respiradero que comunica la sala con la mesa del cronista real."
+  },
+  {
+    "kind": "number",
+    "title": "Los nueve sellos",
+    "symbol": "seal",
+    "question": "Coloca las cifras del 1 al 9 sin repetir para formar un número de nueve cifras. Sus dos primeras cifras deben formar un múltiplo de 2, las tres primeras uno de 3, y así hasta las nueve. ¿Qué número es?",
+    "hints": [
+      "Las posiciones pares deben contener las cuatro cifras pares. En el centro va el 5.",
+      "La cuarta cifra es 2 o 6 porque la tercera es impar. La sexta es 4 u 8 por la suma de las cifras cuarta, quinta y sexta."
+    ],
+    "explanation": "El 5 va en el centro y las pares ocupan los puestos pares. Al exigir divisibilidad por 4 y 6 se reducen las parejas centrales. Prueba después 8 y 7. Solo queda 381654729. Sus prefijos divididos por 2 a 9 dan 19, 127, 954, 7633, 63609, 545221, 4770684 y 42406081.",
+    "solution": [
+      3,
+      8,
+      1,
+      6,
+      5,
+      4,
+      7,
+      2,
+      9
+    ],
+    "size": 0,
+    "data": [],
+    "target": [],
+    "options": [],
+    "id": 99,
+    "scene": "El archivo nacional conserva una carta precintada con nueve sellos numerados. Para abrirla hay que introducir su orden original. La archivera descubre que cada prefijo de la clave obedece a una regla.",
+    "ending": "Se levantan los nueve sellos. La carta contiene una sola frase de la antigua archivera. «A quien haya llegado hasta aquí le confío las llaves del archivo». Al inclinar el sobre, tintinean."
+  },
+  {
+    "kind": "code",
+    "title": "El criptógrafo",
+    "symbol": "lock",
+    "question": "Deduce la clave de 5 cifras distintas del 1 al 9. Para cada intento, «Bien» indica cifras en su sitio y «Fuera», cifras correctas en otro lugar. Los recuentos son exactos.",
+    "hints": [
+      "Suma las dos columnas de cada intento para saber cuántas cifras de esa fila aparecen en la clave.",
+      "La primera cifra es 1. Táchala de los recuentos de cada intento que la incluya."
+    ],
+    "explanation": "La única clave compatible es 12739. Comprueba los aciertos de cada fila contando primero las posiciones exactas y luego las demás coincidencias.",
+    "solution": [
+      1,
+      2,
+      7,
+      3,
+      9
+    ],
+    "size": 5,
+    "data": [
+      4,
+      9,
+      3,
+      7,
+      5,
+      0,
+      3,
+      2,
+      8,
+      6,
+      4,
+      7,
+      0,
+      2,
+      2,
+      3,
+      6,
+      1,
+      9,
+      1,
+      3,
+      1,
+      8,
+      3,
+      6,
+      2,
+      1,
+      2,
+      7,
+      1,
+      6,
+      8,
+      9,
+      1,
+      2,
+      1,
+      7,
+      4,
+      2,
+      6,
+      1,
+      2
+    ],
+    "target": [
+      9
+    ],
+    "options": [],
+    "id": 100,
+    "scene": "Un criptógrafo dejó una caja con tu nombre y una carta sin firmar. «Si logras abrirla, sabrás quién te enseñó a fijarte en los pequeños detalles». Reconoces la forma torcida de escribir los sietes.",
+    "ending": "El 12739 libera la tapa. Dentro está tu primer cuaderno de acertijos. En la última hoja, con el mismo siete torcido, tu abuela ha escrito «Ahora te toca inventar uno para mí»."
+  }
+]

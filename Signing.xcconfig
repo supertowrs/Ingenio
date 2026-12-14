@@ -1,0 +1,2 @@
+INGENIO_BUNDLE_ID = com.example.ingenio
+#include? "Local.xcconfig"
